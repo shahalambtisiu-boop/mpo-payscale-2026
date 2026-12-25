@@ -2,7 +2,7 @@
 <html lang="bn">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>এমপিওভুক্ত শিক্ষক পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)</title>
   <meta name="description" content="এমপিওভুক্ত শিক্ষক-কর্মচারী জাতীয় বেতনস্কেল ২০২৬ (গ্রেড ১-২০) ও বকেয়া হিসাব ক্যালকুলেটর। প্রস্তুতকারক: শাহ আলম, প্রভাষক (হাদিস), নয়াটোলা এ ইউ এন মডেল কামিল মাদ্রাসা।" />
   <meta property="og:title" content="এমপিওভুক্ত শিক্ষক পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)" />
@@ -20,12 +20,12 @@
       --accent-bg: #fef3c7;
       --danger: #b91c1c;
       --danger-bg: #fee2e2;
-      --bg: #f3f6f4;
+      --bg: #f1f5f3;
       --card: #ffffff;
       --text: #1e293b;
       --muted: #475569;
       --border: #cbd5e1;
-      --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      --shadow: 0 3px 12px rgba(15, 23, 42, 0.07);
       --radius: 14px;
     }
 
@@ -35,69 +35,85 @@
       padding: 0;
     }
 
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
     body {
       font-family: "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", "Vrinda", "Segoe UI", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      padding-bottom: 78px;
+      line-height: 1.6;
+      padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
       font-size: 16px;
+      -webkit-text-size-adjust: 100%;
     }
 
+    /* Header */
     .top-header {
       background: linear-gradient(135deg, #0b3d25 0%, #146c43 100%);
       color: #fff;
-      padding: 18px 16px 14px;
+      padding: 16px 14px 13px;
       text-align: center;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
     }
 
     .top-header h1 {
-      font-size: 1.4rem;
+      font-size: clamp(1.08rem, 3.8vw, 1.42rem);
       font-weight: 700;
       margin-bottom: 4px;
+      line-height: 1.35;
     }
 
     .top-header p {
-      font-size: 0.92rem;
+      font-size: clamp(0.78rem, 2.5vw, 0.92rem);
       opacity: 0.92;
+      line-height: 1.4;
     }
 
     .badge-pill {
       display: inline-block;
-      margin-top: 8px;
+      margin-top: 7px;
       background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      padding: 3px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: clamp(0.72rem, 2.2vw, 0.82rem);
+      line-height: 1.35;
     }
 
+    /* Sticky Navigation Tabs */
     .nav-bar {
       position: sticky;
       top: 0;
       z-index: 90;
       background: #ffffff;
       border-bottom: 2px solid #d1e7dd;
-      display: flex;
-      justify-content: center;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      padding: 10px 12px;
-      flex-wrap: wrap;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      padding: 8px 12px;
+      max-width: 100%;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
     .tab-btn {
-      border: 2px solid #cbd5e1;
+      border: 1.5px solid #cbd5e1;
       background: #f8fafc;
       color: #334155;
-      padding: 10px 16px;
+      padding: 9px 10px;
       border-radius: 10px;
-      font-size: 0.98rem;
+      font-size: 0.94rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
       font-family: inherit;
+      text-align: center;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .tab-btn:hover {
@@ -109,40 +125,45 @@
       background: var(--primary);
       color: #fff;
       border-color: var(--primary);
-      box-shadow: 0 3px 8px rgba(15, 81, 50, 0.25);
+      box-shadow: 0 2px 8px rgba(15, 81, 50, 0.25);
     }
 
+    .tab-short { display: none; }
+    .tab-full { display: inline; }
+
+    /* Container */
     .container {
       max-width: 1120px;
-      margin: 18px auto;
-      padding: 0 14px;
+      margin: 14px auto;
+      padding: 0 12px;
     }
 
     .tab-panel { display: none; }
     .tab-panel.active {
       display: block;
-      animation: fadeIn 0.22s ease;
+      animation: fadeIn 0.2s ease;
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
+      from { opacity: 0; transform: translateY(3px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
+    /* Cards */
     .card {
       background: var(--card);
       border-radius: var(--radius);
-      padding: 18px;
-      margin-bottom: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
       box-shadow: var(--shadow);
       border: 1px solid #e2e8f0;
     }
 
     .card-title {
-      font-size: 1.15rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--primary);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       padding-bottom: 8px;
       border-bottom: 2px solid var(--primary-bg);
       display: flex;
@@ -150,31 +171,33 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 8px;
+      line-height: 1.35;
     }
 
     .step-badge {
       background: var(--primary);
       color: #fff;
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.92rem;
-      margin-right: 8px;
+      font-size: 0.88rem;
+      margin-right: 7px;
+      flex-shrink: 0;
     }
 
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
+      gap: 14px;
     }
 
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      gap: 12px;
     }
 
     .grid-4 {
@@ -183,44 +206,36 @@
       gap: 12px;
     }
 
-    @media (max-width: 860px) {
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 640px) {
-      .grid-2, .grid-4 { grid-template-columns: 1fr; }
-      body { font-size: 15px; }
-      .tab-btn { flex: 1 1 auto; text-align: center; padding: 9px 10px; font-size: 0.9rem; }
-    }
-
-    .form-group { margin-bottom: 12px; }
+    /* Form Controls */
+    .form-group { margin-bottom: 11px; }
 
     .form-group label {
       display: block;
       font-weight: 700;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       color: #0f172a;
-      font-size: 0.96rem;
+      font-size: 0.94rem;
     }
 
     .hint {
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: var(--muted);
       margin-top: 4px;
       display: block;
+      line-height: 1.4;
     }
 
     select, input[type="number"], input[type="text"] {
       width: 100%;
-      padding: 10px 12px;
-      font-size: 0.98rem;
-      border: 2px solid var(--border);
+      padding: 10px 11px;
+      font-size: 16px; /* Prevents iOS auto-zoom */
+      border: 1.5px solid var(--border);
       border-radius: 10px;
       background: #fff;
       color: var(--text);
       font-family: inherit;
       font-weight: 600;
+      min-height: 44px; /* Touch friendly */
     }
 
     select:focus, input:focus {
@@ -233,7 +248,7 @@
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
-      padding: 10px 12px;
+      padding: 10px 11px;
       margin-bottom: 10px;
       display: flex;
       align-items: flex-start;
@@ -242,9 +257,9 @@
     }
 
     .toggle-box input[type="checkbox"] {
-      width: 20px;
-      height: 20px;
-      margin-top: 3px;
+      width: 21px;
+      height: 21px;
+      margin-top: 2px;
       accent-color: var(--primary);
       cursor: pointer;
       flex-shrink: 0;
@@ -252,79 +267,75 @@
 
     .toggle-box strong {
       display: block;
-      font-size: 0.95rem;
+      font-size: 0.93rem;
       color: #0f172a;
+      line-height: 1.35;
     }
 
     .toggle-box small {
       color: var(--muted);
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       display: block;
+      margin-top: 2px;
+      line-height: 1.4;
     }
 
+    /* KPI Summary Cards */
     .kpi-card {
       border-radius: 12px;
-      padding: 14px;
-      border: 2px solid transparent;
+      padding: 13px 10px;
+      border: 1.5px solid transparent;
       text-align: center;
     }
 
     .kpi-net {
       background: linear-gradient(135deg, #0f5132 0%, #198754 100%);
       color: #fff;
-      box-shadow: 0 6px 16px rgba(15, 81, 50, 0.28);
+      box-shadow: 0 5px 14px rgba(15, 81, 50, 0.25);
     }
 
-    .kpi-blue {
-      background: #eff6ff;
-      border-color: #bfdbfe;
-      color: #1e3a8a;
-    }
-
-    .kpi-amber {
-      background: #fffbeb;
-      border-color: #fde68a;
-      color: #92400e;
-    }
-
-    .kpi-teal {
-      background: #ecfdf5;
-      border-color: #a7f3d0;
-      color: #065f46;
-    }
+    .kpi-blue { background: #eff6ff; border-color: #bfdbfe; color: #1e3a8a; }
+    .kpi-amber { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .kpi-teal { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
 
     .kpi-label {
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       font-weight: 700;
-      opacity: 0.92;
-      margin-bottom: 4px;
+      opacity: 0.95;
+      margin-bottom: 3px;
     }
 
     .kpi-value {
-      font-size: 1.5rem;
+      font-size: clamp(1.25rem, 4.5vw, 1.55rem);
       font-weight: 800;
       line-height: 1.25;
     }
 
     .kpi-sub {
-      font-size: 0.8rem;
+      font-size: 0.77rem;
       margin-top: 4px;
       opacity: 0.9;
+      line-height: 1.35;
     }
 
-    .table-wrap { overflow-x: auto; }
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
 
     table {
       width: 100%;
       border-collapse: collapse;
       margin-top: 6px;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
     }
 
     th, td {
       border: 1px solid #cbd5e1;
-      padding: 10px 11px;
+      padding: 9px 10px;
       text-align: left;
+      word-break: break-word;
     }
 
     th {
@@ -337,13 +348,13 @@
       text-align: right;
       background: #e8f5ee;
       color: #0f5132;
-      min-width: 125px;
+      min-width: 120px;
     }
 
     th.phase-head small {
       display: block;
       font-weight: 600;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: #334155;
     }
 
@@ -360,69 +371,157 @@
       background: #0f5132;
       color: #fff;
       font-weight: 800;
-      font-size: 1.03rem;
+      font-size: 1rem;
     }
-
     .row-festival td {
       background: #fffbeb;
       color: #78350f;
       font-weight: 700;
     }
 
+    /* Mobile Phase Cards (Hidden on Desktop, Shown on Mobile) */
+    .phase-mobile-grid {
+      display: none;
+    }
+
+    .phase-m-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      background: #fff;
+    }
+
+    .phase-m-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .phase-m-head {
+      background: #e8f5ee;
+      color: #0f5132;
+      padding: 10px 12px;
+      font-weight: 800;
+      font-size: 0.96rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      border-bottom: 1px solid #bbf7d0;
+    }
+
+    .phase-m-head.is-2028 {
+      background: #dbeafe;
+      color: #1e3a8a;
+      border-bottom-color: #bfdbfe;
+    }
+
+    .phase-m-head small {
+      font-weight: 600;
+      font-size: 0.78rem;
+      color: #334155;
+    }
+
+    .phase-m-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.9rem;
+      gap: 8px;
+    }
+
+    .phase-m-row.m-gross {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    .phase-m-row.m-minus {
+      background: #fef2f2;
+      color: #991b1b;
+    }
+
+    .phase-m-row.m-net {
+      background: #0f5132;
+      color: #fff;
+      font-weight: 800;
+      font-size: 1rem;
+      border-bottom: none;
+    }
+
+    .phase-m-row.m-fest {
+      background: #fffbeb;
+      color: #78350f;
+      font-weight: 700;
+      border-bottom: none;
+      border-top: 1px solid #fde68a;
+    }
+
+    /* Banners & Buttons */
     .info-banner {
       background: var(--primary-bg);
-      border-left: 5px solid var(--primary);
-      padding: 12px 14px;
+      border-left: 4px solid var(--primary);
+      padding: 11px 12px;
       border-radius: 8px;
-      margin-bottom: 14px;
-      font-size: 0.93rem;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      line-height: 1.5;
     }
 
     .warn-banner {
       background: var(--accent-bg);
-      border-left: 5px solid var(--accent);
-      padding: 12px 14px;
+      border-left: 4px solid var(--accent);
+      padding: 11px 12px;
       border-radius: 8px;
-      margin-bottom: 14px;
-      font-size: 0.91rem;
+      margin-bottom: 12px;
+      font-size: 0.88rem;
       color: #78350f;
+      line-height: 1.5;
     }
 
     .btn-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
     }
 
     .btn {
-      padding: 10px 18px;
+      padding: 10px 14px;
       border-radius: 10px;
       border: none;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 700;
       cursor: pointer;
       font-family: inherit;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
+      min-height: 42px;
     }
 
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-secondary { background: var(--secondary); color: #fff; }
-    .btn-outline { background: #fff; border: 2px solid #94a3b8; color: #334155; }
+    .btn-outline { background: #fff; border: 1.5px solid #94a3b8; color: #334155; }
 
     .guide-step {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
-      padding: 14px;
-      margin-bottom: 12px;
+      padding: 13px;
+      margin-bottom: 11px;
     }
 
     .guide-step h3 {
       color: var(--primary);
-      font-size: 1.04rem;
-      margin-bottom: 6px;
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .guide-step p {
+      font-size: 0.92rem;
     }
 
     /* Fixed Credit Footer (Visible on ALL tabs/pages) */
@@ -435,31 +534,94 @@
       background: linear-gradient(90deg, #092e1c 0%, #0f5132 50%, #092e1c 100%);
       color: #ffffff;
       text-align: center;
-      padding: 10px 14px;
-      font-size: 0.94rem;
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
+      font-size: clamp(0.75rem, 2.7vw, 0.92rem);
       font-weight: 700;
+      line-height: 1.35;
       border-top: 2px solid #a7f3d0;
-      box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.22);
     }
 
     .fixed-creator-bar span { color: #fde68a; }
 
     .print-only-header { display: none; }
 
+    /* ==================== RESPONSIVE BREAKPOINTS ==================== */
+    @media (max-width: 900px) {
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .kpi-net { grid-column: 1 / -1; }
+      .kpi-teal { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 768px) {
+      .phase-desktop-table { display: none; }
+      .phase-mobile-grid { display: block; }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        font-size: 15px;
+        padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+      }
+      .top-header { padding: 12px 10px 10px; }
+      .nav-bar {
+        padding: 6px 8px;
+        gap: 6px;
+      }
+      .tab-btn {
+        padding: 8px 4px;
+        font-size: 0.82rem;
+        border-radius: 8px;
+      }
+      .tab-full { display: none; }
+      .tab-short { display: inline; }
+      .container {
+        margin: 10px auto;
+        padding: 0 8px;
+      }
+      .card {
+        padding: 12px;
+        border-radius: 12px;
+        margin-bottom: 12px;
+      }
+      .card-title {
+        font-size: 1rem;
+        margin-bottom: 10px;
+      }
+      .grid-2 { grid-template-columns: 1fr; gap: 10px; }
+      .grid-4 { gap: 8px; }
+      .kpi-card { padding: 11px 8px; }
+      table { font-size: 0.82rem; }
+      th, td { padding: 7px 6px; }
+      .btn-row .btn { width: 100%; }
+      .hide-mobile { display: none; }
+    }
+
+    @media (max-width: 375px) {
+      .tab-btn { font-size: 0.76rem; padding: 7px 3px; }
+      table { font-size: 0.78rem; }
+      th, td { padding: 6px 5px; }
+    }
+
+    /* Print Styles */
     @media print {
       body {
         background: #fff;
         padding-bottom: 46px;
         font-size: 12px;
       }
-      .nav-bar, .no-print, .btn-row { display: none !important; }
+      .nav-bar, .no-print, .btn-row, .phase-mobile-grid { display: none !important; }
+      .phase-desktop-table { display: block !important; }
       .tab-panel { display: none !important; }
       #tab-dashboard { display: block !important; }
+      .grid-4 { grid-template-columns: repeat(4, 1fr) !important; }
+      .kpi-net, .kpi-teal { grid-column: auto !important; }
       .card {
         box-shadow: none;
         border: 1px solid #94a3b8;
         break-inside: avoid;
-        padding: 11px;
+        padding: 10px;
         margin-bottom: 10px;
       }
       .print-only-header {
@@ -489,15 +651,24 @@
   <!-- Top Header -->
   <header class="top-header">
     <h1>এমপিওভুক্ত শিক্ষক-কর্মচারী পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)</h1>
-    <p>জাতীয় বেতনস্কেল, ২০২৬ (গ্রেড ১–২০) ও ২৪ ডিসেম্বর ২০২৬-এর শিক্ষা মন্ত্রণালয়ের আদেশ অনুযায়ী সহজ ড্যাশবোর্ড</p>
-    <div class="badge-pill">কার্যকর: ১ জুলাই ২০২৬ | ক্ষেত্র ১ মডেল | ৬, ৭ ও ৮ মাসের ধাপভিত্তিক সঠিক বকেয়া ও প্রতি ধাপের মাসিক বিবরণী</div>
+    <p>জাতীয় বেতনস্কেল, ২০২৬ (গ্রেড ১–২০) ও ২৪ ডিসেম্বর ২০২৬-এর আদেশ অনুযায়ী</p>
+    <div class="badge-pill">কার্যকর: ১ জুলাই ২০২৬ | ক্ষেত্র ১ মডেল | ৬, ৭ ও ৮ মাসের বকেয়া</div>
   </header>
 
   <!-- Sticky Navigation Tabs -->
   <nav class="nav-bar no-print">
-    <button class="tab-btn active" onclick="switchTab('dashboard', this)">📊 সহজ ড্যাশবোর্ড ও বকেয়া হিসাব</button>
-    <button class="tab-btn" onclick="switchTab('chart', this)">📋 গ্রেড ১–২০ সকল ধাপের চার্ট</button>
-    <button class="tab-btn" onclick="switchTab('guide', this)">📘 ব্যবহার নির্দেশিকা ও নীতিমালা</button>
+    <button class="tab-btn active" onclick="switchTab('dashboard', this)">
+      <span class="tab-full">📊 সহজ ড্যাশবোর্ড ও বকেয়া হিসাব</span>
+      <span class="tab-short">📊 হিসাব ও বকেয়া</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('chart', this)">
+      <span class="tab-full">📋 গ্রেড ১–২০ সকল ধাপের চার্ট</span>
+      <span class="tab-short">📋 গ্রেড চার্ট</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('guide', this)">
+      <span class="tab-full">📘 ব্যবহার নির্দেশিকা ও নীতিমালা</span>
+      <span class="tab-short">📘 নির্দেশিকা</span>
+    </button>
   </nav>
 
   <div class="container">
@@ -513,32 +684,13 @@
       <!-- Step 1 -->
       <div class="card no-print">
         <div class="card-title">
-          <span><span class="step-badge">১</span>ব্যক্তিগত ও গ্রেড তথ্য দিন (সহজ নির্বাচন)</span>
-          <button class="btn btn-outline" onclick="resetForm()" style="padding:6px 12px; font-size:0.86rem;">🔄 রিসেট (৯ম গ্রেড নমুনা)</button>
-        </div>
-
-        <div class="grid-3">
-          <div class="form-group">
-            <label for="teacherName">শিক্ষক/কর্মচারীর নাম (ঐচ্ছিক - প্রিন্টের জন্য)</label>
-            <input type="text" id="teacherName" placeholder="যেমন: মো. আব্দুল করিম" oninput="updatePrintInfo()" />
-          </div>
-          <div class="form-group">
-            <label for="instituteName">প্রতিষ্ঠানের নাম ও পদবি (ঐচ্ছিক)</label>
-            <input type="text" id="instituteName" placeholder="যেমন: সহকারী শিক্ষক / প্রভাষক" oninput="updatePrintInfo()" />
-          </div>
-          <div class="form-group">
-            <label for="arrearMonths">বকেয়ার মাস সংখ্যা (জুলাই ২০২৬ থেকে)</label>
-            <select id="arrearMonths" onchange="onMonthChange()">
-              <option value="6" selected>৬ মাস (জুলাই ২০২৬ – ডিসেম্বর ২০২৬: ১ম ধাপ)</option>
-              <option value="7">৭ মাস (জুলাই ২৬ – জানু ২৭: ৬ মাস ১ম ধাপ + ১ মাস ২য় ধাপ)</option>
-              <option value="8">৮ মাস (জুলাই ২৬ – ফেব্রু ২৭: ৬ মাস ১ম ধাপ + ২ মাস ২য় ধাপ)</option>
-            </select>
-          </div>
+          <span><span class="step-badge">১</span>গ্রেড ও বেতন তথ্য দিন</span>
+          <button class="btn btn-outline" onclick="resetForm()" style="padding:6px 11px; min-height:36px; font-size:0.84rem;">🔄 রিসেট</button>
         </div>
 
         <div class="grid-2">
           <div class="form-group">
-            <label for="gradeSelect">বর্তমান গ্রেড নির্বাচন করুন (১ম থেকে ২০তম)</label>
+            <label for="gradeSelect">বর্তমান গ্রেড নির্বাচন করুন (১ম–২০তম)</label>
             <select id="gradeSelect" onchange="onGradeChange()"></select>
             <span class="hint" id="gradeRoleHint"></span>
           </div>
@@ -549,12 +701,31 @@
             <span class="hint" id="scaleRangeHint"></span>
           </div>
         </div>
+
+        <div class="grid-3">
+          <div class="form-group">
+            <label for="arrearMonths">বকেয়ার মাস সংখ্যা (জুলাই ২০২৬ থেকে)</label>
+            <select id="arrearMonths" onchange="onMonthChange()">
+              <option value="6" selected>৬ মাস (জুলাই ২৬ – ডিসে ২৬: ১ম ধাপ)</option>
+              <option value="7">৭ মাস (জুলাই ২৬ – জানু ২৭: ১ম+২য় ধাপ)</option>
+              <option value="8">৮ মাস (জুলাই ২৬ – ফেব্রু ২৭: ১ম+২য় ধাপ)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="teacherName">আপনার নাম (ঐচ্ছিক - প্রিন্টের জন্য)</label>
+            <input type="text" id="teacherName" placeholder="যেমন: মো. আব্দুল করিম" oninput="updatePrintInfo()" />
+          </div>
+          <div class="form-group">
+            <label for="instituteName">প্রতিষ্ঠান ও পদবি (ঐচ্ছিক)</label>
+            <input type="text" id="instituteName" placeholder="যেমন: প্রভাষক / সহকারী শিক্ষক" oninput="updatePrintInfo()" />
+          </div>
+        </div>
       </div>
 
       <!-- Step 2 -->
       <div class="card no-print">
         <div class="card-title">
-          <span><span class="step-badge">২</span>সমন্বয় ও কর্তন অপশন (ডিফল্ট ‘ক্ষেত্র ১’ অনুযায়ী সেট করা আছে)</span>
+          <span><span class="step-badge">২</span>সমন্বয় ও কর্তন অপশন (ডিফল্ট ‘ক্ষেত্র ১’)</span>
         </div>
 
         <div class="grid-2">
@@ -562,7 +733,7 @@
             <label class="toggle-box">
               <input type="checkbox" id="oldJulyInc" checked onchange="onRuleToggle()" />
               <div>
-                <strong>জুলাই ২০২৬-এ পুরোনো (২০১৫) স্কেলে ইনক্রিমেন্ট তুলেছেন (ক্ষেত্র ১)</strong>
+                <strong>জুলাই ২৬-এ পুরোনো (২০১৫) স্কেলে ইনক্রিমেন্ট তুলেছেন (ক্ষেত্র ১)</strong>
                 <small id="drawnBasicPreview"></small>
               </div>
             </label>
@@ -570,24 +741,24 @@
             <label class="toggle-box">
               <input type="checkbox" id="deduct10Percent" checked onchange="calculateAll()" />
               <div>
-                <strong>অবসর (৬%) ও কল্যাণ ট্রাস্ট (৪%) = মোট ১০% কর্তন</strong>
-                <small>বকেয়া ও প্রতি ধাপের মাসিক মূল বেতনের ওপর ১০% কর্তন বাদ দিয়ে নিট হিসাব দেখাবে।</small>
+                <strong>অবসর (৬%) ও কল্যাণ (৪%) = মোট ১০% কর্তন</strong>
+                <small>বকেয়া ও প্রতি ধাপের মাসিক মূল বেতন থেকে ১০% কর্তন বাদ যাবে।</small>
               </div>
             </label>
 
             <label class="toggle-box">
               <input type="checkbox" id="includeNewJulyInc" onchange="calculateAll()" />
               <div>
-                <strong>ঐচ্ছিক: ফিক্সেশনে ১ জুলাই ২০২৬-এর নতুন ইনক্রিমেন্ট যুক্ত করুন</strong>
-                <small>নীতিমালার ‘ক্ষেত্র ১’ অনুযায়ী এটি বন্ধ রাখা হয়েছে (৩০ জুনের বেসিকেই ফিক্সেশন)।</small>
+                <strong>ঐচ্ছিক: ফিক্সেশনে জুলাই ২৬-এর নতুন ইনক্রিমেন্ট যুক্ত করুন</strong>
+                <small>নীতিমালার ‘ক্ষেত্র ১’ অনুযায়ী এটি বন্ধ রাখা হয়েছে।</small>
               </div>
             </label>
 
             <label class="toggle-box" id="extraMonthAllowanceBox" style="display:none; background:#fffbeb; border-color:#fcd34d;">
               <input type="checkbox" id="adjustOnlySixMonths" onchange="calculateAll()" />
               <div>
-                <strong>৭ম/৮ম মাসে (জানু/ফেব্রু ২৭) পুরোনো বিশেষ সুবিধা ও বাড়তি বাড়িভাড়া তোলা হয়নি</strong>
-                <small>ডিসেম্বর ২৬ পর্যন্ত (৬ মাস) পুরোনো ভাতা তোলা হয়ে থাকলে এবং জানু/ফেব্রু ২৭-এ বন্ধ থাকলে টিক দিন (তখন শুধু ৬ মাসের ভাতা সমন্বয় হবে)।</small>
+                <strong>জানু/ফেব্রু ২৭-এ পুরোনো বিশেষ সুবিধা ও বাড়তি বাড়িভাড়া তোলা হয়নি</strong>
+                <small>ডিসেম্বর ২৬ পর্যন্ত (৬ মাস) তোলা হয়ে থাকলে এবং জানু/ফেব্রু ২৭-এ বন্ধ থাকলে টিক দিন।</small>
               </div>
             </label>
           </div>
@@ -596,12 +767,12 @@
             <label class="toggle-box">
               <input type="checkbox" id="adjustSpecial" checked onchange="calculateAll()" />
               <div>
-                <strong>বিশেষ সুবিধা সমন্বয় (১ জুলাই ২০২৬ থেকে বিলুপ্ত)</strong>
+                <strong>বিশেষ সুবিধা সমন্বয় (১ জুলাই ২৬ থেকে বিলুপ্ত)</strong>
                 <small>বকেয়া সময়ে উত্তোলিত বিশেষ সুবিধা বকেয়া থেকে বাদ যাবে।</small>
               </div>
             </label>
-            <div class="form-group" style="padding-left:10px;">
-              <label for="specialMonthlyInput" style="font-size:0.88rem;">মাসিক উত্তোলিত বিশেষ সুবিধা (টাকা):</label>
+            <div class="form-group" style="padding-left:6px;">
+              <label for="specialMonthlyInput" style="font-size:0.86rem;">মাসিক উত্তোলিত বিশেষ সুবিধা (টাকা):</label>
               <input type="number" id="specialMonthlyInput" min="0" oninput="calculateAll()" />
             </div>
 
@@ -609,20 +780,20 @@
               <input type="checkbox" id="adjustHouseRent" checked onchange="calculateAll()" />
               <div>
                 <strong>অতিরিক্ত বাড়িভাড়া সমন্বয় (১৫% বনাম ৩০ জুনের ৭.৫%)</strong>
-                <small>৩১ ডিসে ২৭ পর্যন্ত ৩০ জুনের বাড়িভাড়া প্রাপ্য; ১ জুলাই ২৬ থেকে উত্তোলিত বাড়তি অংশ সমন্বয় হবে।</small>
+                <small>৩১ ডিসে ২৭ পর্যন্ত ৩০ জুনের বাড়িভাড়া প্রাপ্য; জুলাই ২৬+ বাড়তি অংশ সমন্বয় হবে।</small>
               </div>
             </label>
-            <div class="grid-2" style="padding-left:10px; gap:10px;">
+            <div class="grid-2" style="padding-left:6px; gap:8px;">
               <div class="form-group">
-                <label for="juneHRInput" style="font-size:0.84rem;">৩০ জুন ২৬ বাড়িভাড়া (৭.৫% / ন্যূনতম ২,০০০):</label>
+                <label for="juneHRInput" style="font-size:0.82rem;">৩০ জুন ২৬ বাড়িভাড়া (টাকা):</label>
                 <input type="number" id="juneHRInput" min="0" oninput="calculateAll()" />
               </div>
               <div class="form-group">
-                <label for="julyDrawnHRInput" style="font-size:0.84rem;">জুলাই ২৬+ উত্তোলিত বাড়িভাড়া (১৫%):</label>
+                <label for="julyDrawnHRInput" style="font-size:0.82rem;">জুলাই ২৬+ উত্তোলিত (১৫%):</label>
                 <input type="number" id="julyDrawnHRInput" min="0" oninput="calculateAll()" />
               </div>
             </div>
-            <span class="hint" id="houseRentHint" style="padding-left:10px;"></span>
+            <span class="hint" id="houseRentHint" style="padding-left:6px;"></span>
           </div>
         </div>
       </div>
@@ -630,9 +801,9 @@
       <!-- Step 3: Big KPI Cards -->
       <div class="card">
         <div class="card-title">
-          <span><span class="step-badge">৩</span>একনজরে আপনার ফলাফল (নিট বকেয়া ও প্রতি ধাপের নিট মাসিক প্রাপ্য)</span>
+          <span><span class="step-badge">৩</span>একনজরে আপনার ফলাফল</span>
           <div class="btn-row">
-            <button class="btn btn-secondary" onclick="window.print()">🖨️ প্রিন্ট / PDF সেভ করুন</button>
+            <button class="btn btn-secondary" onclick="window.print()">🖨️ প্রিন্ট / PDF সেভ</button>
           </div>
         </div>
 
@@ -643,32 +814,33 @@
             <div class="kpi-sub" id="kpiNetSub">সকল কর্তন ও সমন্বয়ের পর</div>
           </div>
           <div class="kpi-card kpi-blue">
-            <div class="kpi-label">১ম ধাপ নিট মাসিক প্রাপ্য</div>
+            <div class="kpi-label">১ম ধাপ নিট মাসিক</div>
             <div class="kpi-value" id="kpiP1Net">৳ ০</div>
             <div class="kpi-sub" id="kpiP1Sub">বেসিক: ৳ ০</div>
           </div>
           <div class="kpi-card kpi-amber">
-            <div class="kpi-label">২য় ধাপ নিট মাসিক প্রাপ্য</div>
+            <div class="kpi-label">২য় ধাপ নিট মাসিক</div>
             <div class="kpi-value" id="kpiP2Net">৳ ০</div>
             <div class="kpi-sub" id="kpiP2Sub">বেসিক: ৳ ০</div>
           </div>
           <div class="kpi-card kpi-teal">
-            <div class="kpi-label">৩য় ধাপ নিট (জুলাই ২৭ / জানু ২৮)</div>
+            <div class="kpi-label">৩য় ধাপ নিট (জুলাই ২৭ / জানু ২৮+)</div>
             <div class="kpi-value" id="kpiP3Net">৳ ০</div>
-            <div class="kpi-sub" id="kpiP3Sub">জানু ২৮ ভাতাসহ: ৳ ০</div>
+            <div class="kpi-sub" id="kpiP3Sub">জানু ২৮+ ভাতাসহ: ৳ ০</div>
           </div>
         </div>
 
-        <div class="info-banner" style="margin-top:14px; margin-bottom:0;" id="fixationSummaryBanner"></div>
+        <div class="info-banner" style="margin-top:12px; margin-bottom:0;" id="fixationSummaryBanner"></div>
       </div>
 
-      <!-- Step 4: FULL PHASE-BY-PHASE MONTHLY BREAKDOWN TABLE -->
+      <!-- Step 4: FULL PHASE-BY-PHASE MONTHLY BREAKDOWN (Table on Desktop, Cards on Mobile) -->
       <div class="card">
         <div class="card-title">
-          <span><span class="step-badge">৪</span>প্রতি ধাপের মাসিক বেসিক, বাড়িভাড়া, চিকিৎসা, কর্তন ও নিট প্রাপ্য</span>
+          <span><span class="step-badge">৪</span>প্রতি ধাপের বেসিক, বাড়িভাড়া, চিকিৎসা, কর্তন ও নিট প্রাপ্য</span>
         </div>
 
-        <div class="table-wrap">
+        <!-- Desktop Table -->
+        <div class="table-wrap phase-desktop-table">
           <table>
             <thead>
               <tr>
@@ -694,21 +866,25 @@
             <tbody id="phaseFullTableBody"></tbody>
           </table>
         </div>
+
+        <!-- Mobile Stacked Cards (No horizontal scroll!) -->
+        <div class="phase-mobile-grid" id="phaseMobileCards"></div>
+
         <div class="warn-banner" style="margin-top:12px; margin-bottom:0;">
-          <strong>বিশেষ দ্রষ্টব্য:</strong> সরকারি আদেশ অনুযায়ী ১ জুলাই ২০২৬ থেকে ৩১ ডিসেম্বর ২০২৭ পর্যন্ত বাড়িভাড়া, চিকিৎসা ও উৎসব ভাতা <strong>৩০ জুন ২০২৬ তারিখের অঙ্কেই</strong> প্রদেয় হবে। ১ জানুয়ারি ২০২৮ থেকে নতুন মূল বেতনের <strong>১৫% বাড়িভাড়া ও ৫০% উৎসব ভাতা</strong> কার্যকর হবে।
+          <strong>বিশেষ দ্রষ্টব্য:</strong> ৩১ ডিসেম্বর ২০২৭ পর্যন্ত বাড়িভাড়া, চিকিৎসা ও উৎসব ভাতা <strong>৩০ জুন ২০২৬ তারিখের অঙ্কেই</strong> থাকবে। ১ জানুয়ারি ২০২৮ থেকে নতুন মূল বেতনের <strong>১৫% বাড়িভাড়া ও ৫০% উৎসব ভাতা</strong> কার্যকর হবে।
         </div>
       </div>
 
       <!-- Step 5: Detailed Arrear Breakdown -->
       <div class="card">
-        <div class="card-title"><span><span class="step-badge">৫</span>বকেয়া হিসাবের বিস্তারিত বিবরণী (<span id="arrearHeadingText">৬ মাস: জুলাই ২০২৬ – ডিসেম্বর ২০২৬</span>)</span></div>
+        <div class="card-title"><span><span class="step-badge">৫</span>বকেয়া হিসাবের বিবরণী (<span id="arrearHeadingText">৬ মাস</span>)</span></div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>বিবরণ</th>
-                <th class="num">মাসিক (টাকা)</th>
-                <th class="num">মোট (<span id="arrearColMonths">৬</span> মাস) (টাকা)</th>
+                <th class="num">মাসিক</th>
+                <th class="num">মোট (<span id="arrearColMonths">৬</span> মাস)</th>
               </tr>
             </thead>
             <tbody id="arrearTableBody"></tbody>
@@ -722,10 +898,10 @@
     <section id="tab-chart" class="tab-panel">
       <div class="card">
         <div class="card-title">
-          <span>📋 জাতীয় বেতনস্কেল ২০১৫ বনাম ২০২৬ — গ্রেড ১ থেকে ২০ এর সকল ধাপ</span>
+          <span>📋 গ্রেড ১–২০ এর সকল ধাপের তুলনা</span>
         </div>
         <div class="info-banner">
-          নিচের যেকোনো গ্রেড নির্বাচন করলে ২০১৫ ও ২০২৬ স্কেলের প্রতিটি ধাপ দেখতে পাবেন এবং <strong>“এই গ্রেড হিসাব করুন”</strong> বাটনে ক্লিক করে সরাসরি ড্যাশবোর্ডে চলে যেতে পারবেন।
+          যেকোনো গ্রেড বাছাই করে ২০১৫ ও ২০২৬ স্কেলের প্রতিটি ধাপ দেখুন এবং নিচের বাটনে চাপ দিয়ে সরাসরি হিসাব করুন।
         </div>
 
         <div class="grid-2" style="align-items:end;">
@@ -734,7 +910,7 @@
             <select id="chartGradeSelect" onchange="renderChartSteps()"></select>
           </div>
           <div class="form-group">
-            <button class="btn btn-primary" onclick="jumpToGradeCalculator()" style="width:100%; justify-content:center;">🧮 এই গ্রেড দিয়ে ড্যাশবোর্ডে হিসাব করুন</button>
+            <button class="btn btn-primary" onclick="jumpToGradeCalculator()" style="width:100%;">🧮 এই গ্রেড দিয়ে হিসাব করুন</button>
           </div>
         </div>
 
@@ -742,16 +918,16 @@
       </div>
 
       <div class="card">
-        <div class="card-title"><span>📊 একনজরে ১ম–২০তম গ্রেডের প্রারম্ভিক ও সর্বোচ্চ মূল বেতন</span></div>
+        <div class="card-title"><span>📊 একনজরে ১ম–২০তম গ্রেডের প্রারম্ভিক ও সর্বোচ্চ বেতন</span></div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>গ্রেড</th>
-                <th>এমপিওভুক্ত প্রতিষ্ঠানে প্রচলিত পদসমূহ</th>
-                <th>২০১৫ স্কেল (টাকা)</th>
-                <th>২০২৬ স্কেল (টাকা)</th>
-                <th class="num">১ম/২য় ধাপ হার</th>
+                <th class="hide-mobile">প্রচলিত পদসমূহ</th>
+                <th>২০১৫ স্কেল</th>
+                <th>২০২৬ স্কেল</th>
+                <th class="num">হার</th>
               </tr>
             </thead>
             <tbody id="allGradesSummaryBody"></tbody>
@@ -763,48 +939,47 @@
     <!-- ==================== TAB 3: USER GUIDE ==================== -->
     <section id="tab-guide" class="tab-panel">
       <div class="card">
-        <div class="card-title"><span>📘 অ্যাপ ব্যবহার নির্দেশিকা (সকল বয়সের শিক্ষকের জন্য সহজ গাইড)</span></div>
+        <div class="card-title"><span>📘 অ্যাপ ব্যবহার নির্দেশিকা (সহজ গাইড)</span></div>
 
         <div class="guide-step">
           <h3>ধাপ ১: গ্রেড, ৩০ জুন ২০২৬-এর মূল বেতন ও বকেয়ার মাস নির্বাচন</h3>
-          <p>ড্যাশবোর্ডের <strong>‘বর্তমান গ্রেড’</strong> ঘর থেকে আপনার গ্রেড (যেমন ৯ম, ১০ম, ১১তম ইত্যাদি) এবং <strong>‘৩০ জুন ২০২৬ তারিখের মূল বেতন’</strong> তালিকা থেকে ২০২৬ সালের জুন মাসের মূল বেতনটি বেছে নিন। বকেয়া হিসাবের জন্য <strong>৬, ৭ বা ৮ মাস</strong> নির্বাচন করুন।<br>
-          • <strong>৬ মাস (জুলাই–ডিসে ২৬):</strong> পুরো ৬ মাস ১ম ধাপের (৪০%/৫০%) বেসিকে বকেয়া হিসাব হবে।<br>
-          • <strong>৭ মাস (জুলাই ২৬ – জানু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ এবং ৭ম মাস (জানু ২৭) <strong>২য় ধাপের (৭০%/৭৫%)</strong> বেসিকে হিসাব হবে।<br>
-          • <strong>৮ মাস (জুলাই ২৬ – ফেব্রু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ এবং শেষ ২ মাস (জানু ও ফেব্রু ২৭) <strong>২য় ধাপের (৭০%/৭৫%)</strong> বেসিকে হিসাব হবে।</p>
+          <p>ড্যাশবোর্ডের <strong>‘বর্তমান গ্রেড’</strong> থেকে আপনার গ্রেড এবং <strong>‘৩০ জুন ২০২৬ তারিখের মূল বেতন’</strong> থেকে জুন ২৬-এর মূল বেতনটি বেছে নিন। এরপর <strong>৬, ৭ বা ৮ মাস</strong> নির্বাচন করুন:<br>
+          • <strong>৬ মাস (জুলাই–ডিসে ২৬):</strong> পুরো ৬ মাস ১ম ধাপের (৪০%/৫০%) বেসিকে বকেয়া।<br>
+          • <strong>৭ মাস (জুলাই ২৬ – জানু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ + ৭ম মাস (জানু ২৭) <strong>২য় ধাপের (৭০%/৭৫%)</strong> বেসিকে।<br>
+          • <strong>৮ মাস (জুলাই ২৬ – ফেব্রু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ + শেষ ২ মাস (জানু–ফেব্রু ২৭) <strong>২য় ধাপের</strong> বেসিকে।</p>
         </div>
 
         <div class="guide-step">
-          <h3>ধাপ ২: প্রতি ধাপের পূর্ণাঙ্গ মাসিক বেতন (বেসিক, বাড়িভাড়া, চিকিৎসা, কর্তন ও নিট প্রাপ্য)</h3>
-          <p>ড্যাশবোর্ডের <strong>‘ধাপ ৪’</strong>-এ পাশাপাশি ৪টি কলামে—(১) <strong>১ম ধাপ</strong> (জুলাই–ডিসে ২৬), (২) <strong>২য় ধাপ</strong> (জানু–জুন ২৭), (৩) <strong>৩য় ধাপ</strong> (জুলাই–ডিসে ২৭, ইনক্রিমেন্টসহ ১০০%) এবং (৪) <strong>জানুয়ারি ২০২৮ থেকে নতুন ১৫% বাড়িভাড়া ও ৫০% উৎসব ভাতাসহ</strong> প্রতিটি ধাপের বেসিক, বাড়িভাড়া, চিকিৎসা ভাতা, ১০% কর্তন এবং নিট হাতে পাওয়ার টাকা দেখতে পাবেন।</p>
+          <h3>ধাপ ২: প্রতি ধাপের মাসিক বেসিক, ভাতা, কর্তন ও নিট প্রাপ্য</h3>
+          <p><strong>‘ধাপ ৪’</strong> অংশে প্রতিটি ধাপের (১ম ধাপ, ২য় ধাপ, ৩য় ধাপ জুলাই ২৭ এবং জানু ২৮+ নতুন ভাতাসহ) আলাদা আলাদা বেসিক, বাড়িভাড়া, চিকিৎসা ভাতা, ১০% কর্তন এবং হাতে পাওয়ার নিট টাকা দেখতে পাবেন।</p>
         </div>
 
         <div class="guide-step">
           <h3>ধাপ ৩: ‘ক্ষেত্র ১’ ও ২৪ ডিসেম্বর ২০২৬-এর আদেশ অনুযায়ী সমন্বয়</h3>
-          <p><strong>ক) পে-ফিক্সেশন নিয়ম:</strong> ৩০ জুন ২০২৬-এর মূল বেতন থেকে ২০২৬ স্কেলে সমান বা পরবর্তী উচ্চতর ধাপে বেতন নির্ধারণ করা হয় (১ জুলাই ২০২৬-এ নতুন স্কেলের ইনক্রিমেন্ট যুক্ত না করেই)।<br>
-          <strong>খ) পুরোনো ইনক্রিমেন্ট সমন্বয়:</strong> জুলাই ২০২৬ থেকে বকেয়া সময়ে আপনি ইতিমধ্যে ২০১৫ স্কেলের বার্ষিক ইনক্রিমেন্টসহ মূল বেতন উত্তোলন করে থাকলে সেটি প্রাপ্য বকেয়া থেকে বাদ যাবে।<br>
-          <strong>গ) ১০% অবসর ও কল্যাণ কর্তন:</strong> বর্ধিত মূল বেতনের ওপর ৪% কল্যাণ ও ৬% অবসর (মোট ১০%) বাদ দেওয়া হয়।<br>
-          <strong>ঘ) বিশেষ সুবিধা ও অতিরিক্ত বাড়িভাড়া সমন্বয়:</strong> ১ জুলাই ২০২৬ থেকে বিশেষ সুবিধা বিলুপ্ত হয়েছে এবং ৩০ জুন ২০২৬-এর প্রাপ্য ৭.৫% বাড়িভাড়ার চেয়ে ১ জুলাই ২০২৬ থেকে অতিরিক্ত যত টাকা বাড়িভাড়া (১৫% হারে) তোলা হয়েছে, তা বকেয়া থেকে সমন্বয় করা হয়।</p>
+          <p><strong>ক)</strong> ৩০ জুন ২০২৬-এর মূল বেতন থেকে ২০২৬ স্কেলে ফিক্সেশন (জুলাই ২৬-এর নতুন ইনক্রিমেন্ট ছাড়া)।<br>
+          <strong>খ)</strong> জুলাই ২০২৬ থেকে পুরোনো স্কেলে ইনক্রিমেন্টসহ উত্তোলিত মূল বেতন বাদ যাবে।<br>
+          <strong>গ)</strong> বর্ধিত বকেয়া মূল বেতনের ওপর ১০% (৬% অবসর + ৪% কল্যাণ) কর্তন এবং জুলাই ২৬+ সময়ে উত্তোলিত বিশেষ সুবিধা ও অতিরিক্ত বাড়িভাড়া সমন্বয় হবে।</p>
         </div>
 
         <div class="guide-step">
-          <h3>ধাপ ৪: উদাহরণ দিয়ে যাচাই (৯ম গ্রেড, জুন ২৬-এর বেসিক ২৩,১০০ টাকা)</h3>
+          <h3>ধাপ ৪: উদাহরণ যাচাই (৯ম গ্রেড, জুন ২৬-এর বেসিক ২৩,১০০ টাকা)</h3>
           <p>
-            • <strong>৬ মাস (জুলাই–ডিসে ২৬):</strong> ১ম ধাপ (৩২,৩৪০ × ৬ = ১,৯৪,০৪০) − উত্তোলিত (২৪,২৬০ × ৬ = ১,৪৫,৫৬০) = গ্রস ৪৮,৪৮০ − ১০% কর্তন (৪,৮৪৮) − বিশেষ সুবিধা (১৪,৫৫৬) − অতিরিক্ত বাড়িভাড়া (৯,৮৩৪) = <strong>নিট ১৯,২৪২ টাকা</strong>।<br>
-            • <strong>৭ মাস (জানু ২৭ সহ):</strong> প্রথম ৬ মাস ১ম ধাপ (১,৯৪,০৪০) + ৭ম মাস ২য় ধাপ (৩৯,২৭০) = মোট প্রাপ্য ২,৩৩,৩১০ − উত্তোলিত (২৪,২৬০ × ৭ = ১,৬৯,৮২০) = গ্রস ৬৩,৪৯০ − ১০% (৬,৩৪৯) − বিশেষ সুবিধা (৭ মাসে ১৬,৯৮২) − অতিরিক্ত বাড়িভাড়া (৭ মাসে ১১,৪৭৩) = <strong>নিট ২৮,৬৮৬ টাকা</strong>।<br>
-            • <strong>৮ মাস (ফেব্রু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ২ মাস ২য় ধাপ = মোট প্রাপ্য ২,৭২,৫৮০ − উত্তোলিত (১,৯৪,০৮০) = গ্রস ৭৮,৫০০ − ১০% (৭,৮৫০) − বিশেষ সুবিধা (১৯,৪০৮) − অতিরিক্ত বাড়িভাড়া (১৩,১১২) = <strong>নিট ৩৮,১৩০ টাকা</strong>।
+            • <strong>৬ মাস:</strong> গ্রস বকেয়া ৪৮,৪৮০ − ১০% (৪,৮৪৮) − বিশেষ সুবিধা (১৪,৫৫৬) − অতিরিক্ত বাড়িভাড়া (৯,৮৩৪) = <strong>নিট ১৯,২৪২ টাকা</strong>।<br>
+            • <strong>৭ মাস (জানু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ১ মাস ২য় ধাপ = গ্রস ৬৩,৪৯০ − ১০% (৬,৩৪৯) − বিশেষ সুবিধা (১৬,৯৮২) − অতিরিক্ত বাড়িভাড়া (১১,৪৭৩) = <strong>নিট ২৮,৬৮৬ টাকা</strong>।<br>
+            • <strong>৮ মাস (ফেব্রু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ২ মাস ২য় ধাপ = গ্রস ৭৮,৫০০ − ১০% (৭,৮৫০) − বিশেষ সুবিধা (১৯,৪০৮) − অতিরিক্ত বাড়িভাড়া (১৩,১১২) = <strong>নিট ৩৮,১৩০ টাকা</strong>।
           </p>
         </div>
 
         <div class="guide-step">
-          <h3>ধাপ ৫: কাগজে প্রিন্ট বা PDF সংরক্ষণ</h3>
-          <p>আপনার নাম ও প্রতিষ্ঠানের নাম লিখে <strong>‘🖨️ প্রিন্ট / PDF সেভ করুন’</strong> বাটনে চাপ দিলে সুন্দর A4 ফরম্যাটে পুরো বিবরণী প্রিন্ট বা পিডিএফ হিসেবে সেভ করতে পারবেন।</p>
+          <h3>ধাপ ৫: প্রিন্ট ও ফোনের হোম-স্ক্রিনে অ্যাপ হিসেবে রাখা</h3>
+          <p>অ্যাপের ওপরে থাকা <strong>‘প্রিন্ট / PDF সেভ’</strong> বাটনে চাপ দিলে সুন্দর A4 ফরম্যাটে প্রিন্ট বা PDF সেভ করা যাবে। আর Chrome-এর মেনু (⋮) থেকে <strong>“Add to Home Screen”</strong> চাপলে ফোনে অ্যাপের মতো আইকন হয়ে থাকবে।</p>
         </div>
       </div>
     </section>
 
   </div>
 
-  <!-- Fixed Creator Bar (Visible on ALL tabs/pages) -->
+  <!-- Fixed Creator Bar (Visible on ALL tabs/pages & print) -->
   <footer class="fixed-creator-bar">
     প্রস্তুতকারক: <span>শাহ আলম</span>, প্রভাষক (হাদিস), <span>নয়াটোলা এ ইউ এন মডেল কামিল মাদ্রাসা</span>
   </footer>
@@ -862,6 +1037,7 @@
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById('tab-' + tabId).classList.add('active');
       if (btn) btn.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function init() {
@@ -919,11 +1095,11 @@
       const gradeNum = Number(document.getElementById('gradeSelect').value);
       const g = getGradeObj(gradeNum);
 
-      document.getElementById('gradeRoleHint').textContent = "পদসমূহ: " + g.roles;
+      document.getElementById('gradeRoleHint').textContent = "পদ: " + g.roles;
       const max15 = g.s15[g.s15.length - 1];
       const max26 = g.s26[g.s26.length - 1];
       document.getElementById('scaleRangeHint').textContent =
-        `২০১৫ স্কেল: ${formatTk(g.s15[0])}–${formatTk(max15)} | ২০২৬ স্কেল: ${formatTk(g.s26[0])}–${formatTk(max26)} টাকা`;
+        `২০১৫: ${formatTk(g.s15[0])}–${formatTk(max15)} | ২০২৬: ${formatTk(g.s26[0])}–${formatTk(max26)} টাকা`;
 
       const juneSelect = document.getElementById('juneBasicSelect');
       juneSelect.innerHTML = "";
@@ -988,6 +1164,24 @@
         `<strong>নাম:</strong> ${name} &nbsp;|&nbsp; <strong>পদ/প্রতিষ্ঠান:</strong> ${inst} &nbsp;|&nbsp; <strong>গ্রেড:</strong> ${g.label} &nbsp;|&nbsp; <strong>৩০ জুন ২০২৬ মূল বেতন:</strong> ${formatTk(juneBasic)} টাকা`;
     }
 
+    function buildMobilePhaseCard(title, period, is2028, basic, hr, med, gross, ded, net, fest, festNote, deduct10Pct) {
+      return `
+        <div class="phase-m-card">
+          <div class="phase-m-head ${is2028 ? 'is-2028' : ''}">
+            <span>${title}</span>
+            <small>${period}</small>
+          </div>
+          <div class="phase-m-row"><span>মূল বেতন (বেসিক)</span><strong>৳ ${formatTk(basic)}</strong></div>
+          <div class="phase-m-row"><span>বাড়িভাড়া ভাতা</span><strong>৳ ${formatTk(hr)}</strong></div>
+          <div class="phase-m-row"><span>চিকিৎসা ভাতা</span><strong>৳ ${formatTk(med)}</strong></div>
+          <div class="phase-m-row m-gross"><span>মোট গ্রস বেতন-ভাতা</span><strong>৳ ${formatTk(gross)}</strong></div>
+          <div class="phase-m-row m-minus"><span>বাদ: কল্যাণ ও অবসর (১০%)</span><strong>${deduct10Pct ? '− ৳ ' + formatTk(ded) : '৳ ০'}</strong></div>
+          <div class="phase-m-row m-net"><span>নিট মাসিক প্রাপ্য</span><strong>৳ ${formatTk(net)}</strong></div>
+          <div class="phase-m-row m-fest"><span>উৎসব ভাতা (${festNote})</span><strong>৳ ${formatTk(fest)}</strong></div>
+        </div>
+      `;
+    }
+
     function calculateAll() {
       updatePrintInfo();
 
@@ -1025,6 +1219,8 @@
 
       const p1Rate = gradeNum <= 9 ? 0.40 : 0.50;
       const p2Rate = gradeNum <= 9 ? 0.70 : 0.75;
+      const p1LabelPct = gradeNum <= 9 ? "৪০%" : "৫০%";
+      const p2LabelPct = gradeNum <= 9 ? "৭০%" : "৭৫%";
 
       const p1Basic = juneBasic + Math.round(totalDiff * p1Rate);
       const p2Basic = juneBasic + Math.round(totalDiff * p2Rate);
@@ -1070,7 +1266,7 @@
       const festOld = Math.round(juneBasic * 0.50);
       const fest2028 = Math.round(p3Basic * 0.50);
 
-      // 3. Arrear Calculations (Accurate Phase 1 + Phase 2 split)
+      // 3. Arrear Calculations
       let drawnIdx = juneIdx;
       if (hasOldJulyInc && juneIdx < g.s15.length - 1) {
         drawnIdx = juneIdx + 1;
@@ -1102,38 +1298,38 @@
       document.getElementById('arrearColMonths').textContent = toBnDigits(months);
 
       if (months === 6) {
-        document.getElementById('arrearHeadingText').textContent = "৬ মাস: জুলাই ২০২৬ – ডিসেম্বর ২০২৬ (১ম ধাপ)";
+        document.getElementById('arrearHeadingText').textContent = "৬ মাস: জুলাই–ডিসে ২৬";
       } else if (months === 7) {
-        document.getElementById('arrearHeadingText').textContent = "৭ মাস: জুলাই ২৬ – ডিসে ২৬ (১ম ধাপ ৬ মাস) + জানু ২৭ (২য় ধাপ ১ মাস)";
+        document.getElementById('arrearHeadingText').textContent = "৭ মাস: জুলাই ২৬–জানু ২৭";
       } else {
-        document.getElementById('arrearHeadingText').textContent = "৮ মাস: জুলাই ২৬ – ডিসে ২৬ (১ম ধাপ ৬ মাস) + জানু–ফেব্রু ২৭ (২য় ধাপ ২ মাস)";
+        document.getElementById('arrearHeadingText').textContent = "৮ মাস: জুলাই ২৬–ফেব্রু ২৭";
       }
 
-      document.getElementById('thP1Pct').textContent = gradeNum <= 9 ? "৪০%" : "৫০%";
-      document.getElementById('thP2Pct').textContent = gradeNum <= 9 ? "৭০%" : "৭৫%";
+      document.getElementById('thP1Pct').textContent = p1LabelPct;
+      document.getElementById('thP2Pct').textContent = p2LabelPct;
 
       document.getElementById('kpiNetArrear').textContent = "৳ " + formatTk(netArrear);
       document.getElementById('kpiNetSub').textContent =
-        `গ্রস মূল বকেয়া ৳ ${formatTk(grossBasicArrear)} − কর্তন/সমন্বয় ৳ ${formatTk(totalDeductions)}`;
+        `গ্রস ৳ ${formatTk(grossBasicArrear)} − সমন্বয়/কর্তন ৳ ${formatTk(totalDeductions)}`;
 
       document.getElementById('kpiP1Net').textContent = "৳ " + formatTk(p1Net);
-      document.getElementById('kpiP1Sub').textContent = `বেসিক: ৳ ${formatTk(p1Basic)} (${gradeNum <= 9 ? '৪০%' : '৫০%'})`;
+      document.getElementById('kpiP1Sub').textContent = `বেসিক: ৳ ${formatTk(p1Basic)} (${p1LabelPct})`;
 
       document.getElementById('kpiP2Net').textContent = "৳ " + formatTk(p2Net);
-      document.getElementById('kpiP2Sub').textContent = `বেসিক: ৳ ${formatTk(p2Basic)} (${gradeNum <= 9 ? '৭০%' : '৭৫%'})`;
+      document.getElementById('kpiP2Sub').textContent = `বেসিক: ৳ ${formatTk(p2Basic)} (${p2LabelPct})`;
 
       document.getElementById('kpiP3Net').textContent = "৳ " + formatTk(p3aNet);
-      document.getElementById('kpiP3Sub').textContent = `জানু ২৮+ নিট: ৳ ${formatTk(p3bNet)} (বেসিক ${formatTk(p3Basic)})`;
+      document.getElementById('kpiP3Sub').textContent = `জানু ২৮+ নিট: ৳ ${formatTk(p3bNet)} (বেসিক ৳ ${formatTk(p3Basic)})`;
 
       // 5. Fixation Banner
       const incStatusText = includeNewJulyInc
-        ? ` + ১ জুলাই ২০২৬-এর ইনক্রিমেন্টসহ চূড়ান্ত ফিক্সেশন = <strong>${formatTk(fixed2026)} টাকা</strong>`
-        : ` (জুলাই ২০২৬-এর নতুন ইনক্রিমেন্ট ছাড়াই)`;
+        ? ` + জুলাই ২৬-এর ইনক্রিমেন্টসহ <strong>${formatTk(fixed2026)} টাকা</strong>`
+        : ` (জুলাই ২৬-এর নতুন ইনক্রিমেন্ট ছাড়াই)`;
 
       document.getElementById('fixationSummaryBanner').innerHTML =
-        `<strong>পে-ফিক্সেশন বিবরণ:</strong> ${g.label}-এ ৩০ জুন ২০২৬-এর বেসিক <strong>${formatTk(juneBasic)} টাকা</strong> → ২০২৬ স্কেলে নির্ধারিত ধাপ <strong>${formatTk(fixedBeforeInc)} টাকা</strong>${incStatusText}। মোট বেতনবৃদ্ধির অঙ্ক = <strong>${formatTk(totalDiff)} টাকা</strong>।`;
+        `<strong>পে-ফিক্সেশন:</strong> ${g.label}-এ ৩০ জুন ২৬ বেসিক <strong>${formatTk(juneBasic)}</strong> → ২০২৬ স্কেলে নির্ধারিত <strong>${formatTk(fixedBeforeInc)} টাকা</strong>${incStatusText}। মোট বেতনবৃদ্ধি = <strong>${formatTk(totalDiff)} টাকা</strong>।`;
 
-      // 6. FULL PHASE-BY-PHASE BREAKDOWN TABLE
+      // 6A. Desktop Table
       document.getElementById('phaseFullTableBody').innerHTML = `
         <tr>
           <td><strong>মূল বেতন (বেসিক)</strong></td>
@@ -1143,7 +1339,7 @@
           <td class="num">${formatTk(p3Basic)}</td>
         </tr>
         <tr>
-          <td>বাড়িভাড়া ভাতা <small style="color:#64748b;">(ডিসে ২৭ পর্যন্ত ৩০ জুনের হারে; জানু ২৮+ ১৫%)</small></td>
+          <td>বাড়িভাড়া ভাতা <small style="color:#64748b;">(ডিসে ২৭ পর্যন্ত জুন ২৬ হারে; জানু ২৮+ ১৫%)</small></td>
           <td class="num">${formatTk(p1HR)}</td>
           <td class="num">${formatTk(p2HR)}</td>
           <td class="num">${formatTk(p3aHR)}</td>
@@ -1186,15 +1382,22 @@
         </tr>
       `;
 
+      // 6B. Mobile Stacked Phase Cards
+      document.getElementById('phaseMobileCards').innerHTML =
+        buildMobilePhaseCard(`১ম ধাপ (${p1LabelPct})`, "জুলাই ২৬ – ডিসে ২৬", false, p1Basic, p1HR, medAllowance, p1Gross, p1Ded, p1Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard(`২য় ধাপ (${p2LabelPct})`, "জানু ২৭ – জুন ২৭", false, p2Basic, p2HR, medAllowance, p2Gross, p2Ded, p2Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard("৩য় ধাপ (১০০% + ইনক্রিমেন্ট)", "জুলাই ২৭ – ডিসে ২৭", false, p3Basic, p3aHR, medAllowance, p3aGross, p3aDed, p3aNet, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard("পূর্ণাঙ্গ স্কেল ও নতুন ভাতা", "১ জানু ২৮ থেকে কার্যকর", true, p3Basic, p3bHR, medAllowance, p3bGross, p3bDed, p3bNet, fest2028, "নতুন বেসিকের ৫০%", deduct10Pct);
+
       // 7. Arrear Table
       let p2RowHtml = "";
       if (p2Months > 0) {
         const p2Label = p2Months === 1
-          ? "২য় ধাপ প্রাপ্য (জানুয়ারি ২০২৭ = ১ মাস)"
-          : "২য় ধাপ প্রাপ্য (জানু–ফেব্রু ২০২৭ = ২ মাস)";
+          ? "২য় ধাপ (জানু ২৭ = ১ মাস)"
+          : "২য় ধাপ (জানু–ফেব্রু ২৭ = ২ মাস)";
         p2RowHtml = `
           <tr style="background:#fffbeb;">
-            <td><strong>${p2Label}</strong> <small style="color:#92400e;">(মূল বেতনে মাসিক বাড়তি: ${formatTk(p2MonthlyDiff)} টাকা)</small></td>
+            <td><strong>${p2Label}</strong> <small style="color:#92400e; display:block;">(মাসিক বাড়তি: ${formatTk(p2MonthlyDiff)} টাকা)</small></td>
             <td class="num">${formatTk(p2Basic)}</td>
             <td class="num">${formatTk(totalP2NewBasic)}</td>
           </tr>
@@ -1207,38 +1410,38 @@
 
       document.getElementById('arrearTableBody').innerHTML = `
         <tr>
-          <td>১ম ধাপ প্রাপ্য (জুলাই–ডিসেম্বর ২০২৬ = ৬ মাস) <small style="color:#475569;">(মাসিক বাড়তি: ${formatTk(p1MonthlyDiff)} টাকা)</small></td>
+          <td>১ম ধাপ (জুলাই–ডিসে ২৬ = ৬ মাস) <small style="color:#475569; display:block;">(মাসিক বাড়তি: ${formatTk(p1MonthlyDiff)} টাকা)</small></td>
           <td class="num">${formatTk(p1Basic)}</td>
           <td class="num">${formatTk(totalP1NewBasic)}</td>
         </tr>
         ${p2RowHtml}
         <tr>
-          <td><strong>সর্বমোট নতুন প্রাপ্য মূল বেতন (${toBnDigits(months)} মাস)</strong></td>
+          <td><strong>মোট নতুন প্রাপ্য মূল বেতন (${toBnDigits(months)} মাস)</strong></td>
           <td class="num">—</td>
           <td class="num">${formatTk(totalNewBasicAll)}</td>
         </tr>
         <tr>
-          <td>ইতিমধ্যে উত্তোলিত পুরোনো মূল বেতন (${toBnDigits(months)} মাস, ২০১৫ স্কেল${hasOldJulyInc && juneIdx < g.s15.length - 1 ? ', ইনক্রিমেন্টসহ' : ''})</td>
+          <td>উত্তোলিত পুরোনো মূল বেতন (${toBnDigits(months)} মাস${hasOldJulyInc && juneIdx < g.s15.length - 1 ? ', ইনক্রিমেন্টসহ' : ''})</td>
           <td class="num">${formatTk(drawnBasic)}</td>
           <td class="num">${formatTk(totalDrawnBasic)}</td>
         </tr>
         <tr class="row-plus">
-          <td><strong>মূল বেতনের গ্রস বকেয়া (মোট নতুন প্রাপ্য − মোট উত্তোলিত)</strong></td>
-          <td class="num">${p2Months === 0 ? formatTk(p1MonthlyDiff) : "ধাপভেদে ভিন্ন"}</td>
+          <td><strong>মূল বেতনের গ্রস বকেয়া</strong></td>
+          <td class="num">${p2Months === 0 ? formatTk(p1MonthlyDiff) : "ভিন্ন"}</td>
           <td class="num">${formatTk(grossBasicArrear)}</td>
         </tr>
         <tr class="row-minus">
-          <td>বাদ: অবসর (৬%) ও কল্যাণ (৪%) = মোট বকেয়ার ১০% কর্তন</td>
+          <td>বাদ: অবসর ও কল্যাণ (১০%)</td>
           <td class="num">—</td>
           <td class="num">${deduct10Pct ? "− " + formatTk(ded10Amt) : "০"}</td>
         </tr>
         <tr class="row-minus">
-          <td>বাদ: বিলুপ্ত বিশেষ সুবিধা সমন্বয় (${adjMonthNote})</td>
+          <td>বাদ: বিশেষ সুবিধা সমন্বয় (${adjMonthNote})</td>
           <td class="num">${adjustSpecial ? "− " + formatTk(spMonthly) : "০"}</td>
           <td class="num">${adjustSpecial ? "− " + formatTk(spTotal) : "০"}</td>
         </tr>
         <tr class="row-minus">
-          <td>বাদ: অতিরিক্ত বাড়িভাড়া ভাতা সমন্বয় (${adjMonthNote})</td>
+          <td>বাদ: অতিরিক্ত বাড়িভাড়া (${adjMonthNote})</td>
           <td class="num">${adjustHR ? "− " + formatTk(hrExtraMonthly) : "০"}</td>
           <td class="num">${adjustHR ? "− " + formatTk(hrExtraTotal) : "০"}</td>
         </tr>
@@ -1256,8 +1459,8 @@
       let rows = "";
       const maxLen = Math.max(g.s15.length, g.s26.length);
       for (let i = 0; i < maxLen; i++) {
-        const v15 = g.s15[i] !== undefined ? formatTk(g.s15[i]) + " টাকা" : "—";
-        const v26 = g.s26[i] !== undefined ? formatTk(g.s26[i]) + " টাকা" : "—";
+        const v15 = g.s15[i] !== undefined ? formatTk(g.s15[i]) : "—";
+        const v26 = g.s26[i] !== undefined ? formatTk(g.s26[i]) : "—";
         rows += `
           <tr>
             <td><strong>ধাপ ${toBnDigits(i + 1)}</strong></td>
@@ -1275,9 +1478,9 @@
           <table>
             <thead>
               <tr>
-                <th>ধাপ নম্বর</th>
-                <th class="num">জাতীয় বেতনস্কেল, ২০১৫</th>
-                <th class="num">জাতীয় বেতনস্কেল, ২০২৬</th>
+                <th>ধাপ</th>
+                <th class="num">২০১৫ স্কেল (৳)</th>
+                <th class="num">২০২৬ স্কেল (৳)</th>
               </tr>
             </thead>
             <tbody>${rows}</tbody>
@@ -1290,16 +1493,16 @@
       let html = "";
       PAY_SCALES.forEach(g => {
         const s15Range = g.s15.length === 1
-          ? `${formatTk(g.s15[0])} (নির্ধারিত)`
-          : `${formatTk(g.s15[0])} – ${formatTk(g.s15[g.s15.length - 1])}`;
+          ? `${formatTk(g.s15[0])}`
+          : `${formatTk(g.s15[0])}–${formatTk(g.s15[g.s15.length - 1])}`;
         const s26Range = g.s26.length === 1
-          ? `${formatTk(g.s26[0])} (নির্ধারিত)`
-          : `${formatTk(g.s26[0])} – ${formatTk(g.s26[g.s26.length - 1])}`;
-        const rates = g.grade <= 9 ? "৪০% → ৭০%" : "৫০% → ৭৫%";
+          ? `${formatTk(g.s26[0])}`
+          : `${formatTk(g.s26[0])}–${formatTk(g.s26[g.s26.length - 1])}`;
+        const rates = g.grade <= 9 ? "৪০%/৭০%" : "৫০%/৭৫%";
         html += `
           <tr>
             <td><strong>${g.label}</strong></td>
-            <td>${g.roles}</td>
+            <td class="hide-mobile">${g.roles}</td>
             <td>${s15Range}</td>
             <td><strong>${s26Range}</strong></td>
             <td class="num">${rates}</td>
@@ -1315,7 +1518,6 @@
       onGradeChange();
       const firstBtn = document.querySelectorAll('.tab-btn')[0];
       switchTab('dashboard', firstBtn);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     init();
