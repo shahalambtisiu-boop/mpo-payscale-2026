@@ -495,7 +495,7 @@
         </div>
         <div class="guide-step">
           <h3>ধাপ ২: ১ ক্লিকে নাম-পদবিসহ সুন্দর পোস্টার ছবি তৈরি</h3>
-          <p>হিসাব করার পর <strong>‘📸 সুন্দর ছবি (PNG) তৈরি করুন’</strong> বাটনে চাপ দিলে ৪ ধাপ ও বকেয়াসহ একটি সুন্দর পোস্টার তৈরি হবে। প্রিভিউ বক্সের ভেতর থেকেই শিক্ষকের নাম ও পদবি লিখলে সাথে সাথেই ছবিতে যুক্ত হয়ে যাবে।</p>
+          <p>হিসাব করার পর <strong>‘📸 সুন্দর ছবি (PNG) তৈরি করুন’</strong> বাটনে চাপ দিলে ৪ ধাপ ও বকেয়াসহ একটি সুন্দর পোস্টার তৈরি হবে। প্রিভিউ বক্সের ভেতর থেকেই শিক্ষকের নাম ও পদবি লিখলে সাথে সাথেই ছবির ওপরে পাশাপাশি যুক্ত হয়ে যাবে।</p>
         </div>
         <div class="guide-step">
           <h3>ধাপ ৩: ‘ক্ষেত্র ১’ ও ২৪ ডিসেম্বর ২০২৬-এর আদেশ অনুযায়ী সমন্বয়</h3>
@@ -524,11 +524,11 @@
       </div>
       <div class="modal-name-inputs">
         <div>
-          <label for="modalTeacherName">শিক্ষকের নাম (ছবিতে বসবে):</label>
+          <label for="modalTeacherName">শিক্ষকের নাম (সাদা বক্সের ওপরে বসবে):</label>
           <input type="text" id="modalTeacherName" placeholder="যেমন: মো. রেজাউল করিম" oninput="onModalNameInput()" />
         </div>
         <div>
-          <label for="modalInstituteName">পদবি ও প্রতিষ্ঠান:</label>
+          <label for="modalInstituteName">পদবি ও প্রতিষ্ঠান (পাশাপাশি বসবে):</label>
           <input type="text" id="modalInstituteName" placeholder="যেমন: সহকারী শিক্ষক (পদার্থবিজ্ঞান)" oninput="onModalNameInput()" />
         </div>
       </div>
@@ -859,7 +859,8 @@
       if (!lastState) calculateAll();
       const s = lastState;
       const hasTeacher = Boolean(s.teacherName || s.instituteName);
-      const W = 1080, H = hasTeacher ? 1650 : 1540;
+      const topShift = hasTeacher ? 52 : 0;
+      const W = 1080, H = 1560 + topShift;
       const canvas = document.createElement('canvas');
       canvas.width = W; canvas.height = H;
       const ctx = canvas.getContext('2d');
@@ -877,61 +878,80 @@
       ctx.fill();
       ctx.lineWidth = 4; ctx.strokeStyle = '#0f5132'; ctx.stroke();
 
-      const hGrad = ctx.createLinearGradient(36, 36, W - 36, 350);
+      const hGrad = ctx.createLinearGradient(36, 36, W - 36, 350 + topShift);
       hGrad.addColorStop(0, '#0b3d25');
       hGrad.addColorStop(1, '#1565c0');
       ctx.fillStyle = hGrad;
-      roundRect(ctx, 36, 36, W - 72, 330, 32);
+      roundRect(ctx, 36, 36, W - 72, 330 + topShift, 32);
       ctx.fill();
 
       ctx.textAlign = 'center';
       ctx.fillStyle = '#ffffff';
       ctx.font = `bold 38px ${fontF}`;
-      ctx.fillText('৯ম জাতীয় পে-স্কেল ২০২৬', W / 2, 102);
+      ctx.fillText('৯ম জাতীয় পে-স্কেল ২০২৬', W / 2, 100);
 
       ctx.fillStyle = '#fde68a';
       ctx.font = `bold 26px ${fontF}`;
-      ctx.fillText('(এমপিওভুক্ত শিক্ষক-কর্মচারীদের জন্য প্রযোজ্য)', W / 2, 146);
+      ctx.fillText('(এমপিওভুক্ত শিক্ষক-কর্মচারীদের জন্য প্রযোজ্য)', W / 2, 144);
 
       ctx.fillStyle = '#ffffff';
-      ctx.font = `bold 44px ${fontF}`;
-      ctx.fillText('বকেয়া ও ৪ ধাপের বেতন হিসাব', W / 2, 208);
+      ctx.font = `bold 43px ${fontF}`;
+      ctx.fillText('বকেয়া ও ৪ ধাপের বেতন হিসাব', W / 2, 202);
 
+      // Teacher Name & Designation side-by-side right ABOVE the white pill!
+      if (hasTeacher) {
+        const tLine = [s.teacherName, s.instituteName].filter(Boolean).join('  |  ');
+        let tFont = 30;
+        ctx.font = `bold ${tFont}px ${fontF}`;
+        while (tFont > 19 && ctx.measureText(tLine).width > W - 180) {
+          tFont--;
+          ctx.font = `bold ${tFont}px ${fontF}`;
+        }
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.24)';
+        roundRect(ctx, 76, 224, W - 152, 50, 14);
+        ctx.fill();
+
+        ctx.fillStyle = '#fef08a';
+        ctx.fillText(tLine, W / 2, 258);
+      }
+
+      const pillY = 238 + topShift;
       ctx.fillStyle = '#ecfdf5';
-      roundRect(ctx, 76, 240, W - 152, 92, 20);
+      roundRect(ctx, 76, pillY, W - 152, 88, 20);
       ctx.fill();
       ctx.fillStyle = '#0f5132';
       ctx.font = `bold 32px ${fontF}`;
-      ctx.fillText(`${s.g.label}  |  ৩০ জুন ২৬ বেসিক = ${formatTk(s.juneBasic)} টাকা`, W / 2, 298);
+      ctx.fillText(`${s.g.label}  |  ৩০ জুন ২৬ বেসিক = ${formatTk(s.juneBasic)} টাকা`, W / 2, pillY + 55);
 
       ctx.save();
       ctx.globalAlpha = 0.06;
       ctx.fillStyle = '#0f5132';
-      ctx.beginPath(); ctx.arc(W / 2, 940, 230, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(W / 2, 940 + topShift, 230, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 0.10;
       ctx.font = `bold 34px ${fontF}`;
-      ctx.fillText('জাতীয় বেতনস্কেল ২০২৬', W / 2, 928);
+      ctx.fillText('জাতীয় বেতনস্কেল ২০২৬', W / 2, 928 + topShift);
       ctx.font = `bold 26px ${fontF}`;
-      ctx.fillText('প্রস্তুতকারক: শাহ আলম', W / 2, 974);
+      ctx.fillText('প্রস্তুতকারক: শাহ আলম', W / 2, 974 + topShift);
       ctx.restore();
 
+      const arrY = 392 + topShift;
       ctx.fillStyle = '#ffffff';
-      roundRect(ctx, 72, 392, W - 144, 178, 24);
+      roundRect(ctx, 72, arrY, W - 144, 178, 24);
       ctx.fill();
       ctx.lineWidth = 2.5; ctx.strokeStyle = '#198754'; ctx.stroke();
 
       ctx.fillStyle = '#0f5132';
       ctx.font = `bold 30px ${fontF}`;
-      ctx.fillText(`বকেয়া হিসাব (${toBnDigits(s.months)} মাস)`, W / 2, 438);
+      ctx.fillText(`বকেয়া হিসাব (${toBnDigits(s.months)} মাস)`, W / 2, arrY + 46);
 
       ctx.textAlign = 'left';
       ctx.fillStyle = '#1e293b';
       ctx.font = `bold 26px ${fontF}`;
-      ctx.fillText(`গ্রস মূল বকেয়া: ${formatTk(s.grossBasicArrear)} টাকা   |   কর্তন ও সমন্বয়: ${formatTk(s.totalDeductions)} টাকা`, 104, 488);
+      ctx.fillText(`গ্রস মূল বকেয়া: ${formatTk(s.grossBasicArrear)} টাকা   |   কর্তন ও সমন্বয়: ${formatTk(s.totalDeductions)} টাকা`, 104, arrY + 96);
 
       ctx.fillStyle = '#0f5132';
       ctx.font = `bold 33px ${fontF}`;
-      ctx.fillText(`নিট বকেয়া হাতে পাবেন = ${formatTk(s.netArrear)} টাকা`, 104, 540);
+      ctx.fillText(`নিট বকেয়া হাতে পাবেন = ${formatTk(s.netArrear)} টাকা`, 104, arrY + 148);
 
       const phases = [
         {
@@ -960,7 +980,7 @@
         }
       ];
 
-      let y = 594;
+      let y = 594 + topShift;
       const cardH = 188, gap = 20;
       phases.forEach(p => {
         ctx.fillStyle = p.bg;
@@ -988,25 +1008,8 @@
         y += cardH + gap;
       });
 
-      // Teacher Name & Designation (2 clean lines like reference!)
+      const footerY = 1432 + topShift;
       ctx.textAlign = 'center';
-      if (hasTeacher) {
-        if (s.teacherName && s.instituteName) {
-          ctx.fillStyle = '#0f172a';
-          ctx.font = `bold 36px ${fontF}`;
-          ctx.fillText(s.teacherName, W / 2, 1464);
-
-          ctx.fillStyle = '#334155';
-          ctx.font = `bold 26px ${fontF}`;
-          ctx.fillText(s.instituteName, W / 2, 1506);
-        } else {
-          ctx.fillStyle = '#0f172a';
-          ctx.font = `bold 34px ${fontF}`;
-          ctx.fillText(s.teacherName || s.instituteName, W / 2, 1486);
-        }
-      }
-
-      const footerY = hasTeacher ? 1538 : 1432;
       ctx.fillStyle = '#0f5132';
       roundRect(ctx, 72, footerY, W - 144, 68, 16);
       ctx.fill();
