@@ -6,7 +6,7 @@
   <title>এমপিওভুক্ত শিক্ষক পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)</title>
   <meta name="description" content="এমপিওভুক্ত শিক্ষক-কর্মচারী জাতীয় বেতনস্কেল ২০২৬ (গ্রেড ১-২০) ও বকেয়া হিসাব ক্যালকুলেটর। প্রস্তুতকারক: শাহ আলম, প্রভাষক (হাদিস), নয়াটোলা এ ইউ এন মডেল কামিল মাদ্রাসা।" />
   <meta property="og:title" content="এমপিওভুক্ত শিক্ষক পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)" />
-  <meta property="og:description" content="গ্রেড ১–২০ সকল ধাপ, ৬/৭/৮ মাসের সঠিক বকেয়া এবং প্রতি ধাপের মাসিক বেসিক, বাড়িভাড়া, চিকিৎসা, কর্তন ও নিট প্রাপ্য হিসাব। প্রস্তুতকারক: শাহ আলম, প্রভাষক (হাদিস)।" />
+  <meta property="og:description" content="গ্রেড ১–২০ সকল ধাপ, ৬/৭/৮ মাসের বকেয়া ও ১ ক্লিকে সুন্দর পোস্টার ছবি। প্রস্তুতকারক: শাহ আলম, প্রভাষক (হাদিস)।" />
   <meta property="og:type" content="website" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -18,8 +18,6 @@
       --secondary: #0d47a1;
       --accent: #b45309;
       --accent-bg: #fef3c7;
-      --danger: #b91c1c;
-      --danger-bg: #fee2e2;
       --bg: #f1f5f3;
       --card: #ffffff;
       --text: #1e293b;
@@ -28,18 +26,8 @@
       --shadow: 0 3px 12px rgba(15, 23, 42, 0.07);
       --radius: 14px;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      max-width: 100%;
-      overflow-x: hidden;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { max-width: 100%; overflow-x: hidden; }
     body {
       font-family: "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", "Vrinda", "Segoe UI", Arial, sans-serif;
       background: var(--bg);
@@ -49,613 +37,197 @@
       font-size: 16px;
       -webkit-text-size-adjust: 100%;
     }
-
-    /* Header */
     .top-header {
       background: linear-gradient(135deg, #0b3d25 0%, #146c43 100%);
       color: #fff;
-      padding: 16px 14px 13px;
+      padding: 15px 14px 12px;
       text-align: center;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.14);
     }
-
-    .top-header h1 {
-      font-size: clamp(1.08rem, 3.8vw, 1.42rem);
-      font-weight: 700;
-      margin-bottom: 4px;
-      line-height: 1.35;
-    }
-
-    .top-header p {
-      font-size: clamp(0.78rem, 2.5vw, 0.92rem);
-      opacity: 0.92;
-      line-height: 1.4;
-    }
-
+    .top-header h1 { font-size: clamp(1.06rem, 3.8vw, 1.42rem); font-weight: 700; margin-bottom: 4px; line-height: 1.35; }
+    .top-header p { font-size: clamp(0.78rem, 2.5vw, 0.92rem); opacity: 0.92; }
     .badge-pill {
-      display: inline-block;
-      margin-top: 7px;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.32);
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: clamp(0.72rem, 2.2vw, 0.82rem);
-      line-height: 1.35;
+      display: inline-block; margin-top: 7px;
+      background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.32);
+      padding: 3px 10px; border-radius: 999px; font-size: clamp(0.72rem, 2.2vw, 0.82rem);
     }
-
-    /* Sticky Navigation Tabs */
     .nav-bar {
-      position: sticky;
-      top: 0;
-      z-index: 90;
-      background: #ffffff;
+      position: sticky; top: 0; z-index: 90; background: #fff;
       border-bottom: 2px solid #d1e7dd;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      padding: 8px 12px;
-      max-width: 100%;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 8px 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
-
     .tab-btn {
-      border: 1.5px solid #cbd5e1;
-      background: #f8fafc;
-      color: #334155;
-      padding: 9px 10px;
-      border-radius: 10px;
-      font-size: 0.94rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      font-family: inherit;
-      text-align: center;
-      line-height: 1.25;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      border: 1.5px solid #cbd5e1; background: #f8fafc; color: #334155;
+      padding: 9px 8px; border-radius: 10px; font-size: 0.92rem; font-weight: 700;
+      cursor: pointer; font-family: inherit; text-align: center;
+      display: flex; align-items: center; justify-content: center;
     }
-
-    .tab-btn:hover {
-      border-color: var(--primary-light);
-      color: var(--primary);
-    }
-
-    .tab-btn.active {
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-      box-shadow: 0 2px 8px rgba(15, 81, 50, 0.25);
-    }
-
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .tab-short { display: none; }
     .tab-full { display: inline; }
-
-    /* Container */
-    .container {
-      max-width: 1120px;
-      margin: 14px auto;
-      padding: 0 12px;
-    }
-
+    .container { max-width: 1120px; margin: 14px auto; padding: 0 12px; }
     .tab-panel { display: none; }
-    .tab-panel.active {
-      display: block;
-      animation: fadeIn 0.2s ease;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(3px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Cards */
+    .tab-panel.active { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
     .card {
-      background: var(--card);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow);
-      border: 1px solid #e2e8f0;
+      background: var(--card); border-radius: var(--radius); padding: 16px;
+      margin-bottom: 14px; box-shadow: var(--shadow); border: 1px solid #e2e8f0;
     }
-
     .card-title {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 12px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--primary-bg);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      line-height: 1.35;
+      font-size: 1.06rem; font-weight: 700; color: var(--primary);
+      margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--primary-bg);
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
     }
-
     .step-badge {
-      background: var(--primary);
-      color: #fff;
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.88rem;
-      margin-right: 7px;
-      flex-shrink: 0;
+      background: var(--primary); color: #fff; width: 26px; height: 26px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.88rem; margin-right: 7px;
     }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-
-    .grid-4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-    }
-
-    /* Form Controls */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .form-group { margin-bottom: 11px; }
-
-    .form-group label {
-      display: block;
-      font-weight: 700;
-      margin-bottom: 5px;
-      color: #0f172a;
-      font-size: 0.94rem;
-    }
-
-    .hint {
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-top: 4px;
-      display: block;
-      line-height: 1.4;
-    }
-
+    .form-group label { display: block; font-weight: 700; margin-bottom: 5px; color: #0f172a; font-size: 0.93rem; }
+    .hint { font-size: 0.81rem; color: var(--muted); margin-top: 4px; display: block; line-height: 1.4; }
     select, input[type="number"], input[type="text"] {
-      width: 100%;
-      padding: 10px 11px;
-      font-size: 16px; /* Prevents iOS auto-zoom */
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      background: #fff;
-      color: var(--text);
-      font-family: inherit;
-      font-weight: 600;
-      min-height: 44px; /* Touch friendly */
+      width: 100%; padding: 10px 11px; font-size: 16px; border: 1.5px solid var(--border);
+      border-radius: 10px; background: #fff; color: var(--text); font-family: inherit; font-weight: 600; min-height: 44px;
     }
-
-    select:focus, input:focus {
-      outline: none;
-      border-color: var(--primary-light);
-      box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.15);
-    }
-
+    select:focus, input:focus { outline: none; border-color: var(--primary-light); box-shadow: 0 0 0 3px rgba(25,135,84,0.15); }
     .toggle-box {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 10px 11px;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      cursor: pointer;
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px;
+      padding: 10px 11px; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; cursor: pointer;
     }
-
-    .toggle-box input[type="checkbox"] {
-      width: 21px;
-      height: 21px;
-      margin-top: 2px;
-      accent-color: var(--primary);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .toggle-box strong {
-      display: block;
-      font-size: 0.93rem;
-      color: #0f172a;
-      line-height: 1.35;
-    }
-
-    .toggle-box small {
-      color: var(--muted);
-      font-size: 0.82rem;
-      display: block;
-      margin-top: 2px;
-      line-height: 1.4;
-    }
-
-    /* KPI Summary Cards */
-    .kpi-card {
-      border-radius: 12px;
-      padding: 13px 10px;
-      border: 1.5px solid transparent;
-      text-align: center;
-    }
-
-    .kpi-net {
-      background: linear-gradient(135deg, #0f5132 0%, #198754 100%);
-      color: #fff;
-      box-shadow: 0 5px 14px rgba(15, 81, 50, 0.25);
-    }
-
+    .toggle-box input[type="checkbox"] { width: 21px; height: 21px; margin-top: 2px; accent-color: var(--primary); flex-shrink: 0; }
+    .toggle-box strong { display: block; font-size: 0.93rem; color: #0f172a; line-height: 1.35; }
+    .toggle-box small { color: var(--muted); font-size: 0.81rem; display: block; margin-top: 2px; line-height: 1.4; }
+    .kpi-card { border-radius: 12px; padding: 13px 10px; border: 1.5px solid transparent; text-align: center; }
+    .kpi-net { background: linear-gradient(135deg, #0f5132 0%, #198754 100%); color: #fff; box-shadow: 0 5px 14px rgba(15,81,50,0.25); }
     .kpi-blue { background: #eff6ff; border-color: #bfdbfe; color: #1e3a8a; }
     .kpi-amber { background: #fffbeb; border-color: #fde68a; color: #92400e; }
     .kpi-teal { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
-
-    .kpi-label {
-      font-size: 0.83rem;
-      font-weight: 700;
-      opacity: 0.95;
-      margin-bottom: 3px;
-    }
-
-    .kpi-value {
-      font-size: clamp(1.25rem, 4.5vw, 1.55rem);
-      font-weight: 800;
-      line-height: 1.25;
-    }
-
-    .kpi-sub {
-      font-size: 0.77rem;
-      margin-top: 4px;
-      opacity: 0.9;
-      line-height: 1.35;
-    }
-
-    /* Tables */
-    .table-wrap {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 6px;
-      font-size: 0.92rem;
-    }
-
-    th, td {
-      border: 1px solid #cbd5e1;
-      padding: 9px 10px;
-      text-align: left;
-      word-break: break-word;
-    }
-
-    th {
-      background: #f1f5f9;
-      color: #0f172a;
-      font-weight: 700;
-    }
-
-    th.phase-head {
-      text-align: right;
-      background: #e8f5ee;
-      color: #0f5132;
-      min-width: 120px;
-    }
-
-    th.phase-head small {
-      display: block;
-      font-weight: 600;
-      font-size: 0.74rem;
-      color: #334155;
-    }
-
-    .num {
-      text-align: right;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
+    .kpi-label { font-size: 0.83rem; font-weight: 700; margin-bottom: 3px; }
+    .kpi-value { font-size: clamp(1.25rem, 4.5vw, 1.55rem); font-weight: 800; line-height: 1.25; }
+    .kpi-sub { font-size: 0.77rem; margin-top: 4px; opacity: 0.9; line-height: 1.35; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.92rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 10px; text-align: left; word-break: break-word; }
+    th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
+    th.phase-head { text-align: right; background: #e8f5ee; color: #0f5132; min-width: 120px; }
+    th.phase-head small { display: block; font-weight: 600; font-size: 0.74rem; color: #334155; }
+    .num { text-align: right; font-weight: 700; white-space: nowrap; }
     .row-plus td { background: #f0fdf4; color: #166534; }
     .row-minus td { background: #fef2f2; color: #991b1b; }
     .row-gross td { background: #eff6ff; color: #1e3a8a; font-weight: 800; }
-    .row-total td {
-      background: #0f5132;
-      color: #fff;
-      font-weight: 800;
-      font-size: 1rem;
-    }
-    .row-festival td {
-      background: #fffbeb;
-      color: #78350f;
-      font-weight: 700;
-    }
-
-    /* Mobile Phase Cards (Hidden on Desktop, Shown on Mobile) */
-    .phase-mobile-grid {
-      display: none;
-    }
-
-    .phase-m-card {
-      border: 1.5px solid #cbd5e1;
-      border-radius: 12px;
-      overflow: hidden;
-      margin-bottom: 12px;
-      background: #fff;
-    }
-
-    .phase-m-card:last-child {
-      margin-bottom: 0;
-    }
-
+    .row-total td { background: #0f5132; color: #fff; font-weight: 800; font-size: 1rem; }
+    .row-festival td { background: #fffbeb; color: #78350f; font-weight: 700; }
+    .phase-mobile-grid { display: none; }
+    .phase-m-card { border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; margin-bottom: 12px; background: #fff; }
+    .phase-m-card:last-child { margin-bottom: 0; }
     .phase-m-head {
-      background: #e8f5ee;
-      color: #0f5132;
-      padding: 10px 12px;
-      font-weight: 800;
-      font-size: 0.96rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 4px;
-      border-bottom: 1px solid #bbf7d0;
+      background: #e8f5ee; color: #0f5132; padding: 10px 12px; font-weight: 800; font-size: 0.95rem;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #bbf7d0;
     }
-
-    .phase-m-head.is-2028 {
-      background: #dbeafe;
-      color: #1e3a8a;
-      border-bottom-color: #bfdbfe;
-    }
-
-    .phase-m-head small {
-      font-weight: 600;
-      font-size: 0.78rem;
-      color: #334155;
-    }
-
-    .phase-m-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 8px 12px;
-      border-bottom: 1px solid #e2e8f0;
-      font-size: 0.9rem;
-      gap: 8px;
-    }
-
-    .phase-m-row.m-gross {
-      background: #eff6ff;
-      color: #1e3a8a;
-      font-weight: 700;
-    }
-
-    .phase-m-row.m-minus {
-      background: #fef2f2;
-      color: #991b1b;
-    }
-
-    .phase-m-row.m-net {
-      background: #0f5132;
-      color: #fff;
-      font-weight: 800;
-      font-size: 1rem;
-      border-bottom: none;
-    }
-
-    .phase-m-row.m-fest {
-      background: #fffbeb;
-      color: #78350f;
-      font-weight: 700;
-      border-bottom: none;
-      border-top: 1px solid #fde68a;
-    }
-
-    /* Banners & Buttons */
-    .info-banner {
-      background: var(--primary-bg);
-      border-left: 4px solid var(--primary);
-      padding: 11px 12px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-      font-size: 0.9rem;
-      line-height: 1.5;
-    }
-
-    .warn-banner {
-      background: var(--accent-bg);
-      border-left: 4px solid var(--accent);
-      padding: 11px 12px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-      font-size: 0.88rem;
-      color: #78350f;
-      line-height: 1.5;
-    }
-
-    .btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
+    .phase-m-head.is-2028 { background: #dbeafe; color: #1e3a8a; border-bottom-color: #bfdbfe; }
+    .phase-m-head small { font-weight: 600; font-size: 0.78rem; color: #334155; }
+    .phase-m-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; gap: 8px; }
+    .phase-m-row.m-gross { background: #eff6ff; color: #1e3a8a; font-weight: 700; }
+    .phase-m-row.m-minus { background: #fef2f2; color: #991b1b; }
+    .phase-m-row.m-net { background: #0f5132; color: #fff; font-weight: 800; font-size: 1rem; border-bottom: none; }
+    .phase-m-row.m-fest { background: #fffbeb; color: #78350f; font-weight: 700; border-bottom: none; border-top: 1px solid #fde68a; }
+    .info-banner { background: var(--primary-bg); border-left: 4px solid var(--primary); padding: 11px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 0.9rem; }
+    .warn-banner { background: var(--accent-bg); border-left: 4px solid var(--accent); padding: 11px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 0.88rem; color: #78350f; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
     .btn {
-      padding: 10px 14px;
-      border-radius: 10px;
-      border: none;
-      font-size: 0.92rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      min-height: 42px;
+      padding: 10px 14px; border-radius: 10px; border: none; font-size: 0.92rem; font-weight: 700;
+      cursor: pointer; font-family: inherit; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px;
     }
-
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-secondary { background: var(--secondary); color: #fff; }
+    .btn-poster { background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%); color: #fff; box-shadow: 0 3px 10px rgba(37,99,235,0.25); }
     .btn-outline { background: #fff; border: 1.5px solid #94a3b8; color: #334155; }
-
-    .guide-step {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 13px;
-      margin-bottom: 11px;
-    }
-
-    .guide-step h3 {
-      color: var(--primary);
-      font-size: 1rem;
-      margin-bottom: 5px;
-    }
-
-    .guide-step p {
-      font-size: 0.92rem;
-    }
-
-    /* Fixed Credit Footer (Visible on ALL tabs/pages) */
+    .guide-step { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px; margin-bottom: 11px; }
+    .guide-step h3 { color: var(--primary); font-size: 1rem; margin-bottom: 5px; }
+    .guide-step p { font-size: 0.92rem; }
     .fixed-creator-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 9999;
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 999;
       background: linear-gradient(90deg, #092e1c 0%, #0f5132 50%, #092e1c 100%);
-      color: #ffffff;
-      text-align: center;
+      color: #fff; text-align: center;
       padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
-      font-size: clamp(0.75rem, 2.7vw, 0.92rem);
-      font-weight: 700;
-      line-height: 1.35;
-      border-top: 2px solid #a7f3d0;
-      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.22);
+      font-size: clamp(0.75rem, 2.7vw, 0.92rem); font-weight: 700; line-height: 1.35;
+      border-top: 2px solid #a7f3d0; box-shadow: 0 -4px 12px rgba(0,0,0,0.22);
     }
-
     .fixed-creator-bar span { color: #fde68a; }
-
     .print-only-header { display: none; }
 
-    /* ==================== RESPONSIVE BREAKPOINTS ==================== */
+    /* Poster Preview Modal */
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 9999;
+      background: rgba(15, 23, 42, 0.78); padding: 14px;
+      overflow-y: auto; align-items: center; justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #fff; border-radius: 16px; max-width: 520px; width: 100%;
+      padding: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); margin: auto;
+    }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #e2e8f0;
+    }
+    .modal-head h3 { font-size: 1.02rem; color: var(--primary); }
+    .poster-preview-img {
+      width: 100%; height: auto; border-radius: 10px; border: 1px solid #cbd5e1; display: block;
+    }
+
     @media (max-width: 900px) {
       .grid-3 { grid-template-columns: 1fr; }
       .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .kpi-net { grid-column: 1 / -1; }
-      .kpi-teal { grid-column: 1 / -1; }
+      .kpi-net, .kpi-teal { grid-column: 1 / -1; }
     }
-
     @media (max-width: 768px) {
       .phase-desktop-table { display: none; }
       .phase-mobile-grid { display: block; }
     }
-
     @media (max-width: 640px) {
-      body {
-        font-size: 15px;
-        padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px));
-      }
+      body { font-size: 15px; padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
       .top-header { padding: 12px 10px 10px; }
-      .nav-bar {
-        padding: 6px 8px;
-        gap: 6px;
-      }
-      .tab-btn {
-        padding: 8px 4px;
-        font-size: 0.82rem;
-        border-radius: 8px;
-      }
+      .nav-bar { padding: 6px 8px; gap: 6px; }
+      .tab-btn { padding: 8px 4px; font-size: 0.82rem; border-radius: 8px; }
       .tab-full { display: none; }
       .tab-short { display: inline; }
-      .container {
-        margin: 10px auto;
-        padding: 0 8px;
-      }
-      .card {
-        padding: 12px;
-        border-radius: 12px;
-        margin-bottom: 12px;
-      }
-      .card-title {
-        font-size: 1rem;
-        margin-bottom: 10px;
-      }
+      .container { margin: 10px auto; padding: 0 8px; }
+      .card { padding: 12px; border-radius: 12px; margin-bottom: 12px; }
       .grid-2 { grid-template-columns: 1fr; gap: 10px; }
       .grid-4 { gap: 8px; }
-      .kpi-card { padding: 11px 8px; }
       table { font-size: 0.82rem; }
       th, td { padding: 7px 6px; }
       .btn-row .btn { width: 100%; }
       .hide-mobile { display: none; }
     }
-
-    @media (max-width: 375px) {
-      .tab-btn { font-size: 0.76rem; padding: 7px 3px; }
-      table { font-size: 0.78rem; }
-      th, td { padding: 6px 5px; }
-    }
-
-    /* Print Styles */
     @media print {
-      body {
-        background: #fff;
-        padding-bottom: 46px;
-        font-size: 12px;
-      }
-      .nav-bar, .no-print, .btn-row, .phase-mobile-grid { display: none !important; }
+      body { background: #fff; padding-bottom: 46px; font-size: 12px; }
+      .nav-bar, .no-print, .btn-row, .phase-mobile-grid, .modal-backdrop { display: none !important; }
       .phase-desktop-table { display: block !important; }
       .tab-panel { display: none !important; }
       #tab-dashboard { display: block !important; }
       .grid-4 { grid-template-columns: repeat(4, 1fr) !important; }
       .kpi-net, .kpi-teal { grid-column: auto !important; }
-      .card {
-        box-shadow: none;
-        border: 1px solid #94a3b8;
-        break-inside: avoid;
-        padding: 10px;
-        margin-bottom: 10px;
-      }
-      .print-only-header {
-        display: block;
-        border: 2px solid #0f5132;
-        padding: 10px;
-        border-radius: 8px;
-        margin-bottom: 10px;
-        background: #f8fafc;
-      }
-      .fixed-creator-bar {
-        position: fixed;
-        bottom: 0;
-        background: #fff !important;
-        color: #000 !important;
-        border-top: 2px solid #000;
-        box-shadow: none;
-        font-size: 11px;
-        padding: 6px;
-      }
+      .card { box-shadow: none; border: 1px solid #94a3b8; break-inside: avoid; padding: 10px; margin-bottom: 10px; }
+      .print-only-header { display: block; border: 2px solid #0f5132; padding: 10px; border-radius: 8px; margin-bottom: 10px; background: #f8fafc; }
+      .fixed-creator-bar { position: fixed; bottom: 0; background: #fff !important; color: #000 !important; border-top: 2px solid #000; box-shadow: none; font-size: 11px; padding: 6px; }
       .fixed-creator-bar span { color: #000 !important; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Header -->
   <header class="top-header">
     <h1>এমপিওভুক্ত শিক্ষক-কর্মচারী পে-স্কেল ও বকেয়া ক্যালকুলেটর (২০২৬)</h1>
     <p>জাতীয় বেতনস্কেল, ২০২৬ (গ্রেড ১–২০) ও ২৪ ডিসেম্বর ২০২৬-এর আদেশ অনুযায়ী</p>
-    <div class="badge-pill">কার্যকর: ১ জুলাই ২০২৬ | ক্ষেত্র ১ মডেল | ৬, ৭ ও ৮ মাসের বকেয়া</div>
+    <div class="badge-pill">কার্যকর: ১ জুলাই ২০২৬ | ক্ষেত্র ১ মডেল | ৬, ৭ ও ৮ মাসের বকেয়া ও ১ ক্লিকে পোস্টার ছবি</div>
   </header>
 
-  <!-- Sticky Navigation Tabs -->
   <nav class="nav-bar no-print">
     <button class="tab-btn active" onclick="switchTab('dashboard', this)">
       <span class="tab-full">📊 সহজ ড্যাশবোর্ড ও বকেয়া হিসাব</span>
@@ -672,10 +244,7 @@
   </nav>
 
   <div class="container">
-
-    <!-- ==================== TAB 1: DASHBOARD ==================== -->
     <section id="tab-dashboard" class="tab-panel active">
-
       <div class="print-only-header" id="printHeaderBox">
         <div style="font-weight:800; font-size:15px; color:#0f5132;">এমপিওভুক্ত শিক্ষক-কর্মচারী বেতন ও বকেয়া বিবরণী (জাতীয় বেতনস্কেল, ২০২৬)</div>
         <div id="printPersonalInfo" style="margin-top:4px; font-size:12px;"></div>
@@ -694,7 +263,6 @@
             <select id="gradeSelect" onchange="onGradeChange()"></select>
             <span class="hint" id="gradeRoleHint"></span>
           </div>
-
           <div class="form-group">
             <label for="juneBasicSelect">৩০ জুন ২০২৬ তারিখের মূল বেতন (২০১৫ স্কেল)</label>
             <select id="juneBasicSelect" onchange="onJuneBasicChange()"></select>
@@ -712,7 +280,7 @@
             </select>
           </div>
           <div class="form-group">
-            <label for="teacherName">আপনার নাম (ঐচ্ছিক - প্রিন্টের জন্য)</label>
+            <label for="teacherName">আপনার নাম (ঐচ্ছিক - ছবি/প্রিন্টের জন্য)</label>
             <input type="text" id="teacherName" placeholder="যেমন: মো. আব্দুল করিম" oninput="updatePrintInfo()" />
           </div>
           <div class="form-group">
@@ -737,7 +305,6 @@
                 <small id="drawnBasicPreview"></small>
               </div>
             </label>
-
             <label class="toggle-box">
               <input type="checkbox" id="deduct10Percent" checked onchange="calculateAll()" />
               <div>
@@ -745,7 +312,6 @@
                 <small>বকেয়া ও প্রতি ধাপের মাসিক মূল বেতন থেকে ১০% কর্তন বাদ যাবে।</small>
               </div>
             </label>
-
             <label class="toggle-box">
               <input type="checkbox" id="includeNewJulyInc" onchange="calculateAll()" />
               <div>
@@ -753,12 +319,11 @@
                 <small>নীতিমালার ‘ক্ষেত্র ১’ অনুযায়ী এটি বন্ধ রাখা হয়েছে।</small>
               </div>
             </label>
-
             <label class="toggle-box" id="extraMonthAllowanceBox" style="display:none; background:#fffbeb; border-color:#fcd34d;">
               <input type="checkbox" id="adjustOnlySixMonths" onchange="calculateAll()" />
               <div>
                 <strong>জানু/ফেব্রু ২৭-এ পুরোনো বিশেষ সুবিধা ও বাড়তি বাড়িভাড়া তোলা হয়নি</strong>
-                <small>ডিসেম্বর ২৬ পর্যন্ত (৬ মাস) তোলা হয়ে থাকলে এবং জানু/ফেব্রু ২৭-এ বন্ধ থাকলে টিক দিন।</small>
+                <small>শুধু ডিসেম্বর ২৬ পর্যন্ত (৬ মাস) তোলা হয়ে থাকলে টিক দিন।</small>
               </div>
             </label>
           </div>
@@ -798,11 +363,12 @@
         </div>
       </div>
 
-      <!-- Step 3: Big KPI Cards -->
+      <!-- Step 3: KPI Cards + 1-Click Poster Button -->
       <div class="card">
         <div class="card-title">
           <span><span class="step-badge">৩</span>একনজরে আপনার ফলাফল</span>
           <div class="btn-row">
+            <button class="btn btn-poster" onclick="generatePosterImage()">📸 সুন্দর ছবি (PNG) তৈরি করুন</button>
             <button class="btn btn-secondary" onclick="window.print()">🖨️ প্রিন্ট / PDF সেভ</button>
           </div>
         </div>
@@ -833,41 +399,27 @@
         <div class="info-banner" style="margin-top:12px; margin-bottom:0;" id="fixationSummaryBanner"></div>
       </div>
 
-      <!-- Step 4: FULL PHASE-BY-PHASE MONTHLY BREAKDOWN (Table on Desktop, Cards on Mobile) -->
+      <!-- Step 4 -->
       <div class="card">
         <div class="card-title">
           <span><span class="step-badge">৪</span>প্রতি ধাপের বেসিক, বাড়িভাড়া, চিকিৎসা, কর্তন ও নিট প্রাপ্য</span>
         </div>
 
-        <!-- Desktop Table -->
         <div class="table-wrap phase-desktop-table">
           <table>
             <thead>
               <tr>
                 <th>খাত / বিবরণ</th>
-                <th class="phase-head">
-                  ১ম ধাপ (<span id="thP1Pct">৪০%</span>)
-                  <small>জুলাই ২৬ – ডিসে ২৬</small>
-                </th>
-                <th class="phase-head">
-                  ২য় ধাপ (<span id="thP2Pct">৭০%</span>)
-                  <small>জানু ২৭ – জুন ২৭</small>
-                </th>
-                <th class="phase-head">
-                  ৩য় ধাপ (জুলাই ২৭)
-                  <small>জুলাই ২৭ – ডিসে ২৭ (১০০%)</small>
-                </th>
-                <th class="phase-head" style="background:#dbeafe; color:#1e3a8a;">
-                  পূর্ণাঙ্গ স্কেল (জানু ২৮+)
-                  <small>১ জানু ২৮ থেকে নতুন ভাতাসহ</small>
-                </th>
+                <th class="phase-head">১ম ধাপ (<span id="thP1Pct">৪০%</span>)<small>জুলাই ২৬ – ডিসে ২৬</small></th>
+                <th class="phase-head">২য় ধাপ (<span id="thP2Pct">৭০%</span>)<small>জানু ২৭ – জুন ২৭</small></th>
+                <th class="phase-head">৩য় ধাপ (জুলাই ২৭)<small>জুলাই ২৭ – ডিসে ২৭ (১০০%)</small></th>
+                <th class="phase-head" style="background:#dbeafe; color:#1e3a8a;">পূর্ণাঙ্গ স্কেল (জানু ২৮+)<small>১ জানু ২৮ থেকে নতুন ভাতাসহ</small></th>
               </tr>
             </thead>
             <tbody id="phaseFullTableBody"></tbody>
           </table>
         </div>
 
-        <!-- Mobile Stacked Cards (No horizontal scroll!) -->
         <div class="phase-mobile-grid" id="phaseMobileCards"></div>
 
         <div class="warn-banner" style="margin-top:12px; margin-bottom:0;">
@@ -875,7 +427,7 @@
         </div>
       </div>
 
-      <!-- Step 5: Detailed Arrear Breakdown -->
+      <!-- Step 5 -->
       <div class="card">
         <div class="card-title"><span><span class="step-badge">৫</span>বকেয়া হিসাবের বিবরণী (<span id="arrearHeadingText">৬ মাস</span>)</span></div>
         <div class="table-wrap">
@@ -891,19 +443,13 @@
           </table>
         </div>
       </div>
-
     </section>
 
-    <!-- ==================== TAB 2: ALL GRADES & STEPS CHART ==================== -->
+    <!-- TAB 2: CHART -->
     <section id="tab-chart" class="tab-panel">
       <div class="card">
-        <div class="card-title">
-          <span>📋 গ্রেড ১–২০ এর সকল ধাপের তুলনা</span>
-        </div>
-        <div class="info-banner">
-          যেকোনো গ্রেড বাছাই করে ২০১৫ ও ২০২৬ স্কেলের প্রতিটি ধাপ দেখুন এবং নিচের বাটনে চাপ দিয়ে সরাসরি হিসাব করুন।
-        </div>
-
+        <div class="card-title"><span>📋 গ্রেড ১–২০ এর সকল ধাপের তুলনা</span></div>
+        <div class="info-banner">যেকোনো গ্রেড বাছাই করে ২০১৫ ও ২০২৬ স্কেলের প্রতিটি ধাপ দেখুন এবং নিচের বাটনে চাপ দিয়ে সরাসরি হিসাব করুন।</div>
         <div class="grid-2" style="align-items:end;">
           <div class="form-group">
             <label for="chartGradeSelect">গ্রেড বেছে নিন:</label>
@@ -913,7 +459,6 @@
             <button class="btn btn-primary" onclick="jumpToGradeCalculator()" style="width:100%;">🧮 এই গ্রেড দিয়ে হিসাব করুন</button>
           </div>
         </div>
-
         <div id="chartStepComparison"></div>
       </div>
 
@@ -936,56 +481,57 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 3: USER GUIDE ==================== -->
+    <!-- TAB 3: GUIDE -->
     <section id="tab-guide" class="tab-panel">
       <div class="card">
         <div class="card-title"><span>📘 অ্যাপ ব্যবহার নির্দেশিকা (সহজ গাইড)</span></div>
-
         <div class="guide-step">
           <h3>ধাপ ১: গ্রেড, ৩০ জুন ২০২৬-এর মূল বেতন ও বকেয়ার মাস নির্বাচন</h3>
-          <p>ড্যাশবোর্ডের <strong>‘বর্তমান গ্রেড’</strong> থেকে আপনার গ্রেড এবং <strong>‘৩০ জুন ২০২৬ তারিখের মূল বেতন’</strong> থেকে জুন ২৬-এর মূল বেতনটি বেছে নিন। এরপর <strong>৬, ৭ বা ৮ মাস</strong> নির্বাচন করুন:<br>
-          • <strong>৬ মাস (জুলাই–ডিসে ২৬):</strong> পুরো ৬ মাস ১ম ধাপের (৪০%/৫০%) বেসিকে বকেয়া।<br>
-          • <strong>৭ মাস (জুলাই ২৬ – জানু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ + ৭ম মাস (জানু ২৭) <strong>২য় ধাপের (৭০%/৭৫%)</strong> বেসিকে।<br>
-          • <strong>৮ মাস (জুলাই ২৬ – ফেব্রু ২৭):</strong> প্রথম ৬ মাস ১ম ধাপ + শেষ ২ মাস (জানু–ফেব্রু ২৭) <strong>২য় ধাপের</strong> বেসিকে।</p>
+          <p>ড্যাশবোর্ডের <strong>‘বর্তমান গ্রেড’</strong> থেকে আপনার গ্রেড এবং <strong>‘৩০ জুন ২০২৬ তারিখের মূল বেতন’</strong> থেকে জুন ২৬-এর মূল বেতনটি বেছে নিন। এরপর <strong>৬, ৭ বা ৮ মাস</strong> নির্বাচন করুন। ৭ম ও ৮ম মাস (জানু–ফেব্রু ২৭) স্বয়ংক্রিয়ভাবে ২য় ধাপে হিসাব হবে।</p>
         </div>
-
         <div class="guide-step">
-          <h3>ধাপ ২: প্রতি ধাপের মাসিক বেসিক, ভাতা, কর্তন ও নিট প্রাপ্য</h3>
-          <p><strong>‘ধাপ ৪’</strong> অংশে প্রতিটি ধাপের (১ম ধাপ, ২য় ধাপ, ৩য় ধাপ জুলাই ২৭ এবং জানু ২৮+ নতুন ভাতাসহ) আলাদা আলাদা বেসিক, বাড়িভাড়া, চিকিৎসা ভাতা, ১০% কর্তন এবং হাতে পাওয়ার নিট টাকা দেখতে পাবেন।</p>
+          <h3>ধাপ ২: ১ ক্লিকে সুন্দর পোস্টার ছবি তৈরি ও শেয়ার</h3>
+          <p>হিসাব করার পর <strong>‘📸 সুন্দর ছবি (PNG) তৈরি করুন’</strong> বাটনে চাপ দিলে ৪ ধাপ ও বকেয়াসহ একটি সুন্দর পোস্টার তৈরি হবে। সেটি ডাউনলোড করে বা সরাসরি WhatsApp-এ শেয়ার করতে পারবেন।</p>
         </div>
-
         <div class="guide-step">
           <h3>ধাপ ৩: ‘ক্ষেত্র ১’ ও ২৪ ডিসেম্বর ২০২৬-এর আদেশ অনুযায়ী সমন্বয়</h3>
           <p><strong>ক)</strong> ৩০ জুন ২০২৬-এর মূল বেতন থেকে ২০২৬ স্কেলে ফিক্সেশন (জুলাই ২৬-এর নতুন ইনক্রিমেন্ট ছাড়া)।<br>
           <strong>খ)</strong> জুলাই ২০২৬ থেকে পুরোনো স্কেলে ইনক্রিমেন্টসহ উত্তোলিত মূল বেতন বাদ যাবে।<br>
-          <strong>গ)</strong> বর্ধিত বকেয়া মূল বেতনের ওপর ১০% (৬% অবসর + ৪% কল্যাণ) কর্তন এবং জুলাই ২৬+ সময়ে উত্তোলিত বিশেষ সুবিধা ও অতিরিক্ত বাড়িভাড়া সমন্বয় হবে।</p>
+          <strong>গ)</strong> বর্ধিত বকেয়া মূল বেতনের ওপর ১০% (৬% অবসর + ৪% কল্যাণ) কর্তন এবং জুলাই ২৬+ সময়ে উত্তোলিত বিশেষ সুবিধা (১–৯ম গ্রেড ১০%, ১০–২০তম গ্রেড ১৫% ন্যূনতম ১,৫০০ টাকা) ও অতিরিক্ত বাড়িভাড়া সমন্বয় হবে।</p>
         </div>
-
         <div class="guide-step">
           <h3>ধাপ ৪: উদাহরণ যাচাই (৯ম গ্রেড, জুন ২৬-এর বেসিক ২৩,১০০ টাকা)</h3>
           <p>
-            • <strong>৬ মাস:</strong> গ্রস বকেয়া ৪৮,৪৮০ − ১০% (৪,৮৪৮) − বিশেষ সুবিধা (১৪,৫৫৬) − অতিরিক্ত বাড়িভাড়া (৯,৮৩৪) = <strong>নিট ১৯,২৪২ টাকা</strong>।<br>
-            • <strong>৭ মাস (জানু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ১ মাস ২য় ধাপ = গ্রস ৬৩,৪৯০ − ১০% (৬,৩৪৯) − বিশেষ সুবিধা (১৬,৯৮২) − অতিরিক্ত বাড়িভাড়া (১১,৪৭৩) = <strong>নিট ২৮,৬৮৬ টাকা</strong>।<br>
-            • <strong>৮ মাস (ফেব্রু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ২ মাস ২য় ধাপ = গ্রস ৭৮,৫০০ − ১০% (৭,৮৫০) − বিশেষ সুবিধা (১৯,৪০৮) − অতিরিক্ত বাড়িভাড়া (১৩,১১২) = <strong>নিট ৩৮,১৩০ টাকা</strong>।
+            • <strong>৬ মাস:</strong> গ্রস ৪৮,৪৮০ − ১০% (৪,৮৪৮) − বিশেষ সুবিধা (১৪,৫৫৬) − অতিরিক্ত বাড়িভাড়া (৯,৮৩৪) = <strong>নিট ১৯,২৪২ টাকা</strong>।<br>
+            • <strong>৭ মাস (জানু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ১ মাস ২য় ধাপ = গ্রস ৬৩,৪৯০ − সব কর্তন/সমন্বয় = <strong>নিট ২৮,৬৮৬ টাকা</strong>।<br>
+            • <strong>৮ মাস (ফেব্রু ২৭ সহ):</strong> ৬ মাস ১ম ধাপ + ২ মাস ২য় ধাপ = গ্রস ৭৮,৫০০ − সব কর্তন/সমন্বয় = <strong>নিট ৩৮,১৩০ টাকা</strong>।
           </p>
-        </div>
-
-        <div class="guide-step">
-          <h3>ধাপ ৫: প্রিন্ট ও ফোনের হোম-স্ক্রিনে অ্যাপ হিসেবে রাখা</h3>
-          <p>অ্যাপের ওপরে থাকা <strong>‘প্রিন্ট / PDF সেভ’</strong> বাটনে চাপ দিলে সুন্দর A4 ফরম্যাটে প্রিন্ট বা PDF সেভ করা যাবে। আর Chrome-এর মেনু (⋮) থেকে <strong>“Add to Home Screen”</strong> চাপলে ফোনে অ্যাপের মতো আইকন হয়ে থাকবে।</p>
         </div>
       </div>
     </section>
-
   </div>
 
-  <!-- Fixed Creator Bar (Visible on ALL tabs/pages & print) -->
+  <!-- Poster Preview Modal -->
+  <div class="modal-backdrop" id="posterModal" onclick="if(event.target===this) closePosterModal()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>📸 আপনার হিসাবের পোস্টার ছবি প্রস্তুত</h3>
+        <button class="btn btn-outline" onclick="closePosterModal()" style="padding:4px 10px; min-height:32px;">✖</button>
+      </div>
+      <img id="posterPreviewImg" class="poster-preview-img" alt="বেতন ও বকেয়া হিসাব পোস্টার" />
+      <div class="btn-row" style="margin-top:12px;">
+        <button class="btn btn-primary" onclick="downloadPoster()" style="flex:1;">⬇️ গ্যালারিতে সেভ (PNG)</button>
+        <button class="btn btn-poster" onclick="sharePoster()" style="flex:1;">📤 WhatsApp-এ শেয়ার</button>
+      </div>
+      <p class="hint" id="posterShareNote" style="text-align:center; margin-top:6px;">ছবিতে চেপে ধরেও Save Image করতে পারবেন।</p>
+    </div>
+  </div>
+
   <footer class="fixed-creator-bar">
     প্রস্তুতকারক: <span>শাহ আলম</span>, প্রভাষক (হাদিস), <span>নয়াটোলা এ ইউ এন মডেল কামিল মাদ্রাসা</span>
   </footer>
 
   <script>
-    // ==================== OFFICIAL PAY SCALE DATABASE (GRADES 1 TO 20) ====================
     const PAY_SCALES = [
       { grade: 1, label: "১ম গ্রেড", roles: "সচিব / সর্বোচ্চ প্রশাসনিক পদ (এমপিওতে সাধারণত নেই)", s15: [78000], s26: [156000] },
       { grade: 2, label: "২য় গ্রেড", roles: "অতিরিক্ত সচিব সমমান / বিশ্ববিদ্যালয় অধ্যাপক সমমান", s15: [66000, 68480, 71050, 73720, 76490], s26: [132000, 135700, 139400, 143200, 147200, 151200, 153000] },
@@ -1010,10 +556,10 @@
     ];
 
     const bnDigits = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+    let lastState = null;
+    let lastPosterUrl = "";
 
-    function toBnDigits(str) {
-      return String(str).replace(/\d/g, d => bnDigits[d]);
-    }
+    function toBnDigits(str) { return String(str).replace(/\d/g, d => bnDigits[d]); }
 
     function formatTk(num) {
       const rounded = Math.round(num);
@@ -1021,16 +567,13 @@
       let s = Math.abs(rounded).toString();
       if (s.length > 3) {
         const last3 = s.slice(-3);
-        let rest = s.slice(0, -3);
-        rest = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+        let rest = s.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
         s = rest + "," + last3;
       }
       return (isNeg ? "−" : "") + toBnDigits(s);
     }
 
-    function getGradeObj(gradeNum) {
-      return PAY_SCALES.find(g => g.grade === Number(gradeNum));
-    }
+    function getGradeObj(gradeNum) { return PAY_SCALES.find(g => g.grade === Number(gradeNum)); }
 
     function switchTab(tabId, btn) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
@@ -1043,22 +586,12 @@
     function init() {
       const gradeSelect = document.getElementById('gradeSelect');
       const chartSelect = document.getElementById('chartGradeSelect');
-
       PAY_SCALES.forEach(g => {
         const max26 = g.s26[g.s26.length - 1];
         const text = `${g.label} (${formatTk(g.s15[0])} → ${formatTk(g.s26[0])}–${formatTk(max26)} টাকা)`;
-
-        const opt1 = document.createElement('option');
-        opt1.value = g.grade;
-        opt1.textContent = text;
-        gradeSelect.appendChild(opt1);
-
-        const opt2 = document.createElement('option');
-        opt2.value = g.grade;
-        opt2.textContent = text;
-        chartSelect.appendChild(opt2);
+        gradeSelect.add(new Option(text, g.grade));
+        chartSelect.add(new Option(text, g.grade));
       });
-
       gradeSelect.value = "9";
       chartSelect.value = "9";
       onGradeChange(23100);
@@ -1083,51 +616,27 @@
 
     function onMonthChange() {
       const months = Number(document.getElementById('arrearMonths').value);
-      const extraBox = document.getElementById('extraMonthAllowanceBox');
-      extraBox.style.display = months > 6 ? "flex" : "none";
-      if (months <= 6) {
-        document.getElementById('adjustOnlySixMonths').checked = false;
-      }
+      document.getElementById('extraMonthAllowanceBox').style.display = months > 6 ? "flex" : "none";
+      if (months <= 6) document.getElementById('adjustOnlySixMonths').checked = false;
       calculateAll();
     }
 
     function onGradeChange(preferredBasic = null) {
       const gradeNum = Number(document.getElementById('gradeSelect').value);
       const g = getGradeObj(gradeNum);
-
       document.getElementById('gradeRoleHint').textContent = "পদ: " + g.roles;
-      const max15 = g.s15[g.s15.length - 1];
-      const max26 = g.s26[g.s26.length - 1];
       document.getElementById('scaleRangeHint').textContent =
-        `২০১৫: ${formatTk(g.s15[0])}–${formatTk(max15)} | ২০২৬: ${formatTk(g.s26[0])}–${formatTk(max26)} টাকা`;
+        `২০১৫: ${formatTk(g.s15[0])}–${formatTk(g.s15[g.s15.length - 1])} | ২০২৬: ${formatTk(g.s26[0])}–${formatTk(g.s26[g.s26.length - 1])} টাকা`;
 
       const juneSelect = document.getElementById('juneBasicSelect');
       juneSelect.innerHTML = "";
-      g.s15.forEach((val, idx) => {
-        const opt = document.createElement('option');
-        opt.value = val;
-        opt.textContent = `${formatTk(val)} টাকা (ধাপ ${toBnDigits(idx + 1)})`;
-        juneSelect.appendChild(opt);
-      });
-
-      if (preferredBasic && g.s15.includes(preferredBasic)) {
-        juneSelect.value = preferredBasic;
-      } else {
-        juneSelect.value = g.s15[0];
-      }
-
+      g.s15.forEach((val, idx) => juneSelect.add(new Option(`${formatTk(val)} টাকা (ধাপ ${toBnDigits(idx + 1)})`, val)));
+      juneSelect.value = (preferredBasic && g.s15.includes(preferredBasic)) ? preferredBasic : g.s15[0];
       onJuneBasicChange();
     }
 
-    function onJuneBasicChange() {
-      syncDefaultAllowances();
-      calculateAll();
-    }
-
-    function onRuleToggle() {
-      syncDefaultAllowances();
-      calculateAll();
-    }
+    function onJuneBasicChange() { syncDefaultAllowances(); calculateAll(); }
+    function onRuleToggle() { syncDefaultAllowances(); calculateAll(); }
 
     function syncDefaultAllowances() {
       const gradeNum = Number(document.getElementById('gradeSelect').value);
@@ -1135,24 +644,16 @@
       const juneBasic = Number(document.getElementById('juneBasicSelect').value);
       const juneIdx = g.s15.indexOf(juneBasic);
       const hasOldJulyInc = document.getElementById('oldJulyInc').checked;
-
-      let drawnIdx = juneIdx;
-      if (hasOldJulyInc && juneIdx < g.s15.length - 1) {
-        drawnIdx = juneIdx + 1;
-      }
+      let drawnIdx = (hasOldJulyInc && juneIdx < g.s15.length - 1) ? juneIdx + 1 : juneIdx;
       const drawnBasic = g.s15[drawnIdx];
 
       document.getElementById('drawnBasicPreview').textContent =
         `জুলাই ২৬ থেকে উত্তোলিত পুরোনো মূল বেতন: ${formatTk(drawnBasic)} টাকা (ধাপ ${toBnDigits(drawnIdx + 1)})।`;
 
       const spRate = gradeNum <= 9 ? 0.10 : 0.15;
-      const defaultSpecial = Math.max(1500, Math.round(drawnBasic * spRate));
-      document.getElementById('specialMonthlyInput').value = defaultSpecial;
-
-      const juneHR = Math.max(2000, Math.round(juneBasic * 0.075));
-      const julyDrawnHR = Math.max(2000, Math.round(drawnBasic * 0.15));
-      document.getElementById('juneHRInput').value = juneHR;
-      document.getElementById('julyDrawnHRInput').value = julyDrawnHR;
+      document.getElementById('specialMonthlyInput').value = Math.max(1500, Math.round(drawnBasic * spRate));
+      document.getElementById('juneHRInput').value = Math.max(2000, Math.round(juneBasic * 0.075));
+      document.getElementById('julyDrawnHRInput').value = Math.max(2000, Math.round(drawnBasic * 0.15));
     }
 
     function updatePrintInfo() {
@@ -1167,10 +668,7 @@
     function buildMobilePhaseCard(title, period, is2028, basic, hr, med, gross, ded, net, fest, festNote, deduct10Pct) {
       return `
         <div class="phase-m-card">
-          <div class="phase-m-head ${is2028 ? 'is-2028' : ''}">
-            <span>${title}</span>
-            <small>${period}</small>
-          </div>
+          <div class="phase-m-head ${is2028 ? 'is-2028' : ''}"><span>${title}</span><small>${period}</small></div>
           <div class="phase-m-row"><span>মূল বেতন (বেসিক)</span><strong>৳ ${formatTk(basic)}</strong></div>
           <div class="phase-m-row"><span>বাড়িভাড়া ভাতা</span><strong>৳ ${formatTk(hr)}</strong></div>
           <div class="phase-m-row"><span>চিকিৎসা ভাতা</span><strong>৳ ${formatTk(med)}</strong></div>
@@ -1178,21 +676,17 @@
           <div class="phase-m-row m-minus"><span>বাদ: কল্যাণ ও অবসর (১০%)</span><strong>${deduct10Pct ? '− ৳ ' + formatTk(ded) : '৳ ০'}</strong></div>
           <div class="phase-m-row m-net"><span>নিট মাসিক প্রাপ্য</span><strong>৳ ${formatTk(net)}</strong></div>
           <div class="phase-m-row m-fest"><span>উৎসব ভাতা (${festNote})</span><strong>৳ ${formatTk(fest)}</strong></div>
-        </div>
-      `;
+        </div>`;
     }
 
     function calculateAll() {
       updatePrintInfo();
-
       const gradeNum = Number(document.getElementById('gradeSelect').value);
       const g = getGradeObj(gradeNum);
       const juneBasic = Number(document.getElementById('juneBasicSelect').value);
       const juneIdx = g.s15.indexOf(juneBasic);
       const months = Number(document.getElementById('arrearMonths').value);
-
-      const p1Months = 6;
-      const p2Months = Math.max(0, months - 6);
+      const p1Months = 6, p2Months = Math.max(0, months - 6);
 
       const hasOldJulyInc = document.getElementById('oldJulyInc').checked;
       const includeNewJulyInc = document.getElementById('includeNewJulyInc').checked;
@@ -1201,20 +695,13 @@
       const adjustHR = document.getElementById('adjustHouseRent').checked;
       const onlySixMonthsAllowance = document.getElementById('adjustOnlySixMonths').checked;
 
-      // 1. Pay Fixation in 2026 Scale
-      const excessOverStart = juneBasic - g.s15[0];
-      const targetPay = g.s26[0] + excessOverStart;
-
+      const targetPay = g.s26[0] + (juneBasic - g.s15[0]);
       let fixedIdx = g.s26.findIndex(v => v >= targetPay);
       if (fixedIdx === -1) fixedIdx = g.s26.length - 1;
       const fixedBeforeInc = g.s26[fixedIdx];
 
-      let finalFixedIdx = fixedIdx;
-      if (includeNewJulyInc && finalFixedIdx < g.s26.length - 1) {
-        finalFixedIdx += 1;
-      }
+      let finalFixedIdx = (includeNewJulyInc && fixedIdx < g.s26.length - 1) ? fixedIdx + 1 : fixedIdx;
       const fixed2026 = g.s26[finalFixedIdx];
-
       const totalDiff = fixed2026 - juneBasic;
 
       const p1Rate = gradeNum <= 9 ? 0.40 : 0.50;
@@ -1224,15 +711,8 @@
 
       const p1Basic = juneBasic + Math.round(totalDiff * p1Rate);
       const p2Basic = juneBasic + Math.round(totalDiff * p2Rate);
+      const p3Basic = g.s26[finalFixedIdx < g.s26.length - 1 ? finalFixedIdx + 1 : finalFixedIdx];
 
-      // Phase 3 (1 July 2027: 100% + July 2027 increment)
-      let p3Idx = finalFixedIdx;
-      if (p3Idx < g.s26.length - 1) {
-        p3Idx += 1;
-      }
-      const p3Basic = g.s26[p3Idx];
-
-      // 2. House Rent & Medical across Phases
       const juneHR = Number(document.getElementById('juneHRInput').value) || 0;
       const julyDrawnHR = Number(document.getElementById('julyDrawnHRInput').value) || 0;
       const hrExtraMonthly = adjustHR ? Math.max(0, julyDrawnHR - juneHR) : 0;
@@ -1240,284 +720,342 @@
       document.getElementById('houseRentHint').textContent =
         `মাসিক অতিরিক্ত বাড়িভাড়া সমন্বয়: ${formatTk(julyDrawnHR)} − ${formatTk(juneHR)} = ${formatTk(hrExtraMonthly)} টাকা/মাস।`;
 
-      const medAllowance = 500;
+      const med = 500;
       const hr2028 = Math.round(p3Basic * 0.15);
 
-      const p1HR = juneHR;
-      const p1Gross = p1Basic + p1HR + medAllowance;
-      const p1Ded = deduct10Pct ? Math.round(p1Basic * 0.10) : 0;
-      const p1Net = p1Gross - p1Ded;
-
-      const p2HR = juneHR;
-      const p2Gross = p2Basic + p2HR + medAllowance;
-      const p2Ded = deduct10Pct ? Math.round(p2Basic * 0.10) : 0;
-      const p2Net = p2Gross - p2Ded;
-
-      const p3aHR = juneHR;
-      const p3aGross = p3Basic + p3aHR + medAllowance;
-      const p3aDed = deduct10Pct ? Math.round(p3Basic * 0.10) : 0;
-      const p3aNet = p3aGross - p3aDed;
-
-      const p3bHR = hr2028;
-      const p3bGross = p3Basic + p3bHR + medAllowance;
-      const p3bDed = deduct10Pct ? Math.round(p3Basic * 0.10) : 0;
-      const p3bNet = p3bGross - p3bDed;
+      const p1HR = juneHR, p1Gross = p1Basic + p1HR + med, p1Ded = deduct10Pct ? Math.round(p1Basic * 0.10) : 0, p1Net = p1Gross - p1Ded;
+      const p2HR = juneHR, p2Gross = p2Basic + p2HR + med, p2Ded = deduct10Pct ? Math.round(p2Basic * 0.10) : 0, p2Net = p2Gross - p2Ded;
+      const p3aHR = juneHR, p3aGross = p3Basic + p3aHR + med, p3aDed = deduct10Pct ? Math.round(p3Basic * 0.10) : 0, p3aNet = p3aGross - p3aDed;
+      const p3bHR = hr2028, p3bGross = p3Basic + p3bHR + med, p3bDed = deduct10Pct ? Math.round(p3Basic * 0.10) : 0, p3bNet = p3bGross - p3bDed;
 
       const festOld = Math.round(juneBasic * 0.50);
       const fest2028 = Math.round(p3Basic * 0.50);
 
-      // 3. Arrear Calculations
-      let drawnIdx = juneIdx;
-      if (hasOldJulyInc && juneIdx < g.s15.length - 1) {
-        drawnIdx = juneIdx + 1;
-      }
+      let drawnIdx = (hasOldJulyInc && juneIdx < g.s15.length - 1) ? juneIdx + 1 : juneIdx;
       const drawnBasic = g.s15[drawnIdx];
 
       const totalP1NewBasic = p1Basic * p1Months;
       const totalP2NewBasic = p2Basic * p2Months;
       const totalNewBasicAll = totalP1NewBasic + totalP2NewBasic;
-
       const totalDrawnBasic = drawnBasic * months;
       const grossBasicArrear = totalNewBasicAll - totalDrawnBasic;
 
       const p1MonthlyDiff = p1Basic - drawnBasic;
       const p2MonthlyDiff = p2Basic - drawnBasic;
-
       const ded10Amt = deduct10Pct ? Math.round(grossBasicArrear * 0.10) : 0;
 
       const allowanceAdjMonths = (months > 6 && onlySixMonthsAllowance) ? 6 : months;
       const spMonthly = adjustSpecial ? (Number(document.getElementById('specialMonthlyInput').value) || 0) : 0;
       const spTotal = spMonthly * allowanceAdjMonths;
       const hrExtraTotal = hrExtraMonthly * allowanceAdjMonths;
-
       const totalDeductions = ded10Amt + spTotal + hrExtraTotal;
       const netArrear = grossBasicArrear - totalDeductions;
 
-      // 4. Update KPI Cards
+      lastState = {
+        g, juneBasic, months, p1LabelPct, p2LabelPct, fixed2026, totalDiff,
+        p1Basic, p1HR, p1Ded, p1Net, p2Basic, p2HR, p2Ded, p2Net,
+        p3Basic, p3aHR, p3aDed, p3aNet, p3bHR, p3bDed, p3bNet,
+        med, festOld, fest2028, grossBasicArrear, totalDeductions, netArrear,
+        teacherName: document.getElementById('teacherName').value.trim(),
+        instituteName: document.getElementById('instituteName').value.trim()
+      };
+
       document.getElementById('kpiMonthsLabel').textContent = toBnDigits(months);
       document.getElementById('arrearColMonths').textContent = toBnDigits(months);
-
-      if (months === 6) {
-        document.getElementById('arrearHeadingText').textContent = "৬ মাস: জুলাই–ডিসে ২৬";
-      } else if (months === 7) {
-        document.getElementById('arrearHeadingText').textContent = "৭ মাস: জুলাই ২৬–জানু ২৭";
-      } else {
-        document.getElementById('arrearHeadingText').textContent = "৮ মাস: জুলাই ২৬–ফেব্রু ২৭";
-      }
-
+      document.getElementById('arrearHeadingText').textContent =
+        months === 6 ? "৬ মাস: জুলাই–ডিসে ২৬" : (months === 7 ? "৭ মাস: জুলাই ২৬–জানু ২৭" : "৮ মাস: জুলাই ২৬–ফেব্রু ২৭");
       document.getElementById('thP1Pct').textContent = p1LabelPct;
       document.getElementById('thP2Pct').textContent = p2LabelPct;
 
       document.getElementById('kpiNetArrear').textContent = "৳ " + formatTk(netArrear);
-      document.getElementById('kpiNetSub').textContent =
-        `গ্রস ৳ ${formatTk(grossBasicArrear)} − সমন্বয়/কর্তন ৳ ${formatTk(totalDeductions)}`;
-
+      document.getElementById('kpiNetSub').textContent = `গ্রস ৳ ${formatTk(grossBasicArrear)} − সমন্বয়/কর্তন ৳ ${formatTk(totalDeductions)}`;
       document.getElementById('kpiP1Net').textContent = "৳ " + formatTk(p1Net);
       document.getElementById('kpiP1Sub').textContent = `বেসিক: ৳ ${formatTk(p1Basic)} (${p1LabelPct})`;
-
       document.getElementById('kpiP2Net').textContent = "৳ " + formatTk(p2Net);
       document.getElementById('kpiP2Sub').textContent = `বেসিক: ৳ ${formatTk(p2Basic)} (${p2LabelPct})`;
-
       document.getElementById('kpiP3Net').textContent = "৳ " + formatTk(p3aNet);
       document.getElementById('kpiP3Sub').textContent = `জানু ২৮+ নিট: ৳ ${formatTk(p3bNet)} (বেসিক ৳ ${formatTk(p3Basic)})`;
 
-      // 5. Fixation Banner
-      const incStatusText = includeNewJulyInc
-        ? ` + জুলাই ২৬-এর ইনক্রিমেন্টসহ <strong>${formatTk(fixed2026)} টাকা</strong>`
-        : ` (জুলাই ২৬-এর নতুন ইনক্রিমেন্ট ছাড়াই)`;
-
+      const incStatusText = includeNewJulyInc ? ` + জুলাই ২৬ ইনক্রিমেন্টসহ <strong>${formatTk(fixed2026)} টাকা</strong>` : ` (জুলাই ২৬-এর নতুন ইনক্রিমেন্ট ছাড়াই)`;
       document.getElementById('fixationSummaryBanner').innerHTML =
         `<strong>পে-ফিক্সেশন:</strong> ${g.label}-এ ৩০ জুন ২৬ বেসিক <strong>${formatTk(juneBasic)}</strong> → ২০২৬ স্কেলে নির্ধারিত <strong>${formatTk(fixedBeforeInc)} টাকা</strong>${incStatusText}। মোট বেতনবৃদ্ধি = <strong>${formatTk(totalDiff)} টাকা</strong>।`;
 
-      // 6A. Desktop Table
       document.getElementById('phaseFullTableBody').innerHTML = `
-        <tr>
-          <td><strong>মূল বেতন (বেসিক)</strong></td>
-          <td class="num">${formatTk(p1Basic)}</td>
-          <td class="num">${formatTk(p2Basic)}</td>
-          <td class="num">${formatTk(p3Basic)}</td>
-          <td class="num">${formatTk(p3Basic)}</td>
-        </tr>
-        <tr>
-          <td>বাড়িভাড়া ভাতা <small style="color:#64748b;">(ডিসে ২৭ পর্যন্ত জুন ২৬ হারে; জানু ২৮+ ১৫%)</small></td>
-          <td class="num">${formatTk(p1HR)}</td>
-          <td class="num">${formatTk(p2HR)}</td>
-          <td class="num">${formatTk(p3aHR)}</td>
-          <td class="num">${formatTk(p3bHR)}</td>
-        </tr>
-        <tr>
-          <td>চিকিৎসা ভাতা</td>
-          <td class="num">${formatTk(medAllowance)}</td>
-          <td class="num">${formatTk(medAllowance)}</td>
-          <td class="num">${formatTk(medAllowance)}</td>
-          <td class="num">${formatTk(medAllowance)}</td>
-        </tr>
-        <tr class="row-gross">
-          <td>মোট মাসিক বেতন ও ভাতা (গ্রস)</td>
-          <td class="num">${formatTk(p1Gross)}</td>
-          <td class="num">${formatTk(p2Gross)}</td>
-          <td class="num">${formatTk(p3aGross)}</td>
-          <td class="num">${formatTk(p3bGross)}</td>
-        </tr>
-        <tr class="row-minus">
-          <td>বাদ: কল্যাণ (৪%) ও অবসর (৬%) = ১০% কর্তন</td>
-          <td class="num">${deduct10Pct ? "− " + formatTk(p1Ded) : "০"}</td>
-          <td class="num">${deduct10Pct ? "− " + formatTk(p2Ded) : "০"}</td>
-          <td class="num">${deduct10Pct ? "− " + formatTk(p3aDed) : "০"}</td>
-          <td class="num">${deduct10Pct ? "− " + formatTk(p3bDed) : "০"}</td>
-        </tr>
-        <tr class="row-total">
-          <td>নিট মাসিক প্রাপ্য (হাতে পাবেন)</td>
-          <td class="num">৳ ${formatTk(p1Net)}</td>
-          <td class="num">৳ ${formatTk(p2Net)}</td>
-          <td class="num">৳ ${formatTk(p3aNet)}</td>
-          <td class="num">৳ ${formatTk(p3bNet)}</td>
-        </tr>
-        <tr class="row-festival">
-          <td>উৎসব ভাতা (প্রতি উৎসবে - ৫০%)</td>
-          <td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td>
-          <td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td>
-          <td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td>
-          <td class="num">${formatTk(fest2028)} <small style="font-weight:400;">(নতুন ৫০%)</small></td>
-        </tr>
-      `;
+        <tr><td><strong>মূল বেতন (বেসিক)</strong></td><td class="num">${formatTk(p1Basic)}</td><td class="num">${formatTk(p2Basic)}</td><td class="num">${formatTk(p3Basic)}</td><td class="num">${formatTk(p3Basic)}</td></tr>
+        <tr><td>বাড়িভাড়া ভাতা <small style="color:#64748b;">(ডিসে ২৭ পর্যন্ত জুন ২৬ হারে; জানু ২৮+ ১৫%)</small></td><td class="num">${formatTk(p1HR)}</td><td class="num">${formatTk(p2HR)}</td><td class="num">${formatTk(p3aHR)}</td><td class="num">${formatTk(p3bHR)}</td></tr>
+        <tr><td>চিকিৎসা ভাতা</td><td class="num">${formatTk(med)}</td><td class="num">${formatTk(med)}</td><td class="num">${formatTk(med)}</td><td class="num">${formatTk(med)}</td></tr>
+        <tr class="row-gross"><td>মোট মাসিক বেতন ও ভাতা (গ্রস)</td><td class="num">${formatTk(p1Gross)}</td><td class="num">${formatTk(p2Gross)}</td><td class="num">${formatTk(p3aGross)}</td><td class="num">${formatTk(p3bGross)}</td></tr>
+        <tr class="row-minus"><td>বাদ: কল্যাণ (৪%) ও অবসর (৬%) = ১০% কর্তন</td><td class="num">${deduct10Pct ? "− " + formatTk(p1Ded) : "০"}</td><td class="num">${deduct10Pct ? "− " + formatTk(p2Ded) : "০"}</td><td class="num">${deduct10Pct ? "− " + formatTk(p3aDed) : "০"}</td><td class="num">${deduct10Pct ? "− " + formatTk(p3bDed) : "০"}</td></tr>
+        <tr class="row-total"><td>নিট মাসিক প্রাপ্য (হাতে পাবেন)</td><td class="num">৳ ${formatTk(p1Net)}</td><td class="num">৳ ${formatTk(p2Net)}</td><td class="num">৳ ${formatTk(p3aNet)}</td><td class="num">৳ ${formatTk(p3bNet)}</td></tr>
+        <tr class="row-festival"><td>উৎসব ভাতা (প্রতি উৎসবে - ৫০%)</td><td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td><td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td><td class="num">${formatTk(festOld)} <small style="font-weight:400;">(জুন ২৬ হারে)</small></td><td class="num">${formatTk(fest2028)} <small style="font-weight:400;">(নতুন ৫০%)</small></td></tr>`;
 
-      // 6B. Mobile Stacked Phase Cards
       document.getElementById('phaseMobileCards').innerHTML =
-        buildMobilePhaseCard(`১ম ধাপ (${p1LabelPct})`, "জুলাই ২৬ – ডিসে ২৬", false, p1Basic, p1HR, medAllowance, p1Gross, p1Ded, p1Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
-        buildMobilePhaseCard(`২য় ধাপ (${p2LabelPct})`, "জানু ২৭ – জুন ২৭", false, p2Basic, p2HR, medAllowance, p2Gross, p2Ded, p2Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
-        buildMobilePhaseCard("৩য় ধাপ (১০০% + ইনক্রিমেন্ট)", "জুলাই ২৭ – ডিসে ২৭", false, p3Basic, p3aHR, medAllowance, p3aGross, p3aDed, p3aNet, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
-        buildMobilePhaseCard("পূর্ণাঙ্গ স্কেল ও নতুন ভাতা", "১ জানু ২৮ থেকে কার্যকর", true, p3Basic, p3bHR, medAllowance, p3bGross, p3bDed, p3bNet, fest2028, "নতুন বেসিকের ৫০%", deduct10Pct);
+        buildMobilePhaseCard(`১ম ধাপ (${p1LabelPct})`, "জুলাই ২৬ – ডিসে ২৬", false, p1Basic, p1HR, med, p1Gross, p1Ded, p1Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard(`২য় ধাপ (${p2LabelPct})`, "জানু ২৭ – জুন ২৭", false, p2Basic, p2HR, med, p2Gross, p2Ded, p2Net, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard("৩য় ধাপ (১০০% + ইনক্রিমেন্ট)", "জুলাই ২৭ – ডিসে ২৭", false, p3Basic, p3aHR, med, p3aGross, p3aDed, p3aNet, festOld, "জুন ২৬ হারে ৫০%", deduct10Pct) +
+        buildMobilePhaseCard("পূর্ণাঙ্গ স্কেল ও নতুন ভাতা", "১ জানু ২৮ থেকে কার্যকর", true, p3Basic, p3bHR, med, p3bGross, p3bDed, p3bNet, fest2028, "নতুন বেসিকের ৫০%", deduct10Pct);
 
-      // 7. Arrear Table
       let p2RowHtml = "";
       if (p2Months > 0) {
-        const p2Label = p2Months === 1
-          ? "২য় ধাপ (জানু ২৭ = ১ মাস)"
-          : "২য় ধাপ (জানু–ফেব্রু ২৭ = ২ মাস)";
-        p2RowHtml = `
-          <tr style="background:#fffbeb;">
-            <td><strong>${p2Label}</strong> <small style="color:#92400e; display:block;">(মাসিক বাড়তি: ${formatTk(p2MonthlyDiff)} টাকা)</small></td>
-            <td class="num">${formatTk(p2Basic)}</td>
-            <td class="num">${formatTk(totalP2NewBasic)}</td>
-          </tr>
-        `;
+        const p2Label = p2Months === 1 ? "২য় ধাপ (জানু ২৭ = ১ মাস)" : "২য় ধাপ (জানু–ফেব্রু ২৭ = ২ মাস)";
+        p2RowHtml = `<tr style="background:#fffbeb;"><td><strong>${p2Label}</strong> <small style="color:#92400e; display:block;">(মাসিক বাড়তি: ${formatTk(p2MonthlyDiff)} টাকা)</small></td><td class="num">${formatTk(p2Basic)}</td><td class="num">${formatTk(totalP2NewBasic)}</td></tr>`;
       }
-
-      const adjMonthNote = allowanceAdjMonths === months
-        ? `${toBnDigits(allowanceAdjMonths)} মাস`
-        : `${toBnDigits(allowanceAdjMonths)} মাস (জুলাই–ডিসে ২৬)`;
-
+      const adjMonthNote = allowanceAdjMonths === months ? `${toBnDigits(allowanceAdjMonths)} মাস` : `${toBnDigits(allowanceAdjMonths)} মাস (জুলাই–ডিসে ২৬)`;
       document.getElementById('arrearTableBody').innerHTML = `
-        <tr>
-          <td>১ম ধাপ (জুলাই–ডিসে ২৬ = ৬ মাস) <small style="color:#475569; display:block;">(মাসিক বাড়তি: ${formatTk(p1MonthlyDiff)} টাকা)</small></td>
-          <td class="num">${formatTk(p1Basic)}</td>
-          <td class="num">${formatTk(totalP1NewBasic)}</td>
-        </tr>
+        <tr><td>১ম ধাপ (জুলাই–ডিসে ২৬ = ৬ মাস) <small style="color:#475569; display:block;">(মাসিক বাড়তি: ${formatTk(p1MonthlyDiff)} টাকা)</small></td><td class="num">${formatTk(p1Basic)}</td><td class="num">${formatTk(totalP1NewBasic)}</td></tr>
         ${p2RowHtml}
-        <tr>
-          <td><strong>মোট নতুন প্রাপ্য মূল বেতন (${toBnDigits(months)} মাস)</strong></td>
-          <td class="num">—</td>
-          <td class="num">${formatTk(totalNewBasicAll)}</td>
-        </tr>
-        <tr>
-          <td>উত্তোলিত পুরোনো মূল বেতন (${toBnDigits(months)} মাস${hasOldJulyInc && juneIdx < g.s15.length - 1 ? ', ইনক্রিমেন্টসহ' : ''})</td>
-          <td class="num">${formatTk(drawnBasic)}</td>
-          <td class="num">${formatTk(totalDrawnBasic)}</td>
-        </tr>
-        <tr class="row-plus">
-          <td><strong>মূল বেতনের গ্রস বকেয়া</strong></td>
-          <td class="num">${p2Months === 0 ? formatTk(p1MonthlyDiff) : "ভিন্ন"}</td>
-          <td class="num">${formatTk(grossBasicArrear)}</td>
-        </tr>
-        <tr class="row-minus">
-          <td>বাদ: অবসর ও কল্যাণ (১০%)</td>
-          <td class="num">—</td>
-          <td class="num">${deduct10Pct ? "− " + formatTk(ded10Amt) : "০"}</td>
-        </tr>
-        <tr class="row-minus">
-          <td>বাদ: বিশেষ সুবিধা সমন্বয় (${adjMonthNote})</td>
-          <td class="num">${adjustSpecial ? "− " + formatTk(spMonthly) : "০"}</td>
-          <td class="num">${adjustSpecial ? "− " + formatTk(spTotal) : "০"}</td>
-        </tr>
-        <tr class="row-minus">
-          <td>বাদ: অতিরিক্ত বাড়িভাড়া (${adjMonthNote})</td>
-          <td class="num">${adjustHR ? "− " + formatTk(hrExtraMonthly) : "০"}</td>
-          <td class="num">${adjustHR ? "− " + formatTk(hrExtraTotal) : "০"}</td>
-        </tr>
-        <tr class="row-total">
-          <td colspan="2">সর্বমোট নিট বকেয়া হাতে পাবেন (${toBnDigits(months)} মাস)</td>
-          <td class="num">৳ ${formatTk(netArrear)}</td>
-        </tr>
-      `;
+        <tr><td><strong>মোট নতুন প্রাপ্য মূল বেতন (${toBnDigits(months)} মাস)</strong></td><td class="num">—</td><td class="num">${formatTk(totalNewBasicAll)}</td></tr>
+        <tr><td>উত্তোলিত পুরোনো মূল বেতন (${toBnDigits(months)} মাস${hasOldJulyInc && juneIdx < g.s15.length - 1 ? ', ইনক্রিমেন্টসহ' : ''})</td><td class="num">${formatTk(drawnBasic)}</td><td class="num">${formatTk(totalDrawnBasic)}</td></tr>
+        <tr class="row-plus"><td><strong>মূল বেতনের গ্রস বকেয়া</strong></td><td class="num">${p2Months === 0 ? formatTk(p1MonthlyDiff) : "ভিন্ন"}</td><td class="num">${formatTk(grossBasicArrear)}</td></tr>
+        <tr class="row-minus"><td>বাদ: অবসর ও কল্যাণ (১০%)</td><td class="num">—</td><td class="num">${deduct10Pct ? "− " + formatTk(ded10Amt) : "০"}</td></tr>
+        <tr class="row-minus"><td>বাদ: বিশেষ সুবিধা সমন্বয় (${adjMonthNote})</td><td class="num">${adjustSpecial ? "− " + formatTk(spMonthly) : "০"}</td><td class="num">${adjustSpecial ? "− " + formatTk(spTotal) : "০"}</td></tr>
+        <tr class="row-minus"><td>বাদ: অতিরিক্ত বাড়িভাড়া (${adjMonthNote})</td><td class="num">${adjustHR ? "− " + formatTk(hrExtraMonthly) : "০"}</td><td class="num">${adjustHR ? "− " + formatTk(hrExtraTotal) : "০"}</td></tr>
+        <tr class="row-total"><td colspan="2">সর্বমোট নিট বকেয়া হাতে পাবেন (${toBnDigits(months)} মাস)</td><td class="num">৳ ${formatTk(netArrear)}</td></tr>`;
     }
 
+    // ==================== 1-CLICK POSTER IMAGE GENERATOR (HTML5 CANVAS) ====================
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function generatePosterImage() {
+      if (!lastState) calculateAll();
+      const s = lastState;
+      const W = 1080, H = 1600;
+      const canvas = document.createElement('canvas');
+      canvas.width = W; canvas.height = H;
+      const ctx = canvas.getContext('2d');
+      const fontF = '"Noto Sans Bengali", "SolaimanLipi", "Kalpurush", "Segoe UI", Arial, sans-serif';
+
+      // Background
+      const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+      bgGrad.addColorStop(0, '#dbeafe');
+      bgGrad.addColorStop(0.5, '#e8f5ee');
+      bgGrad.addColorStop(1, '#e2e8f0');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Outer Card Container
+      ctx.fillStyle = '#f8fafc';
+      roundRect(ctx, 36, 36, W - 72, H - 72, 34);
+      ctx.fill();
+      ctx.lineWidth = 4;
+      ctx.strokeStyle = '#0f5132';
+      ctx.stroke();
+
+      // Top Header Banner
+      const hGrad = ctx.createLinearGradient(36, 36, W - 36, 350);
+      hGrad.addColorStop(0, '#0b3d25');
+      hGrad.addColorStop(1, '#1565c0');
+      ctx.fillStyle = hGrad;
+      roundRect(ctx, 36, 36, W - 72, 330, 32);
+      ctx.fill();
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `bold 38px ${fontF}`;
+      ctx.fillText('৯ম জাতীয় পে-স্কেল ২০২৬', W / 2, 102);
+
+      ctx.fillStyle = '#fde68a';
+      ctx.font = `bold 26px ${fontF}`;
+      ctx.fillText('(এমপিওভুক্ত শিক্ষক-কর্মচারীদের জন্য প্রযোজ্য)', W / 2, 146);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `bold 44px ${fontF}`;
+      ctx.fillText('বকেয়া ও ৪ ধাপের বেতন হিসাব', W / 2, 208);
+
+      // Info Pill inside Header
+      ctx.fillStyle = '#ecfdf5';
+      roundRect(ctx, 76, 240, W - 152, 92, 20);
+      ctx.fill();
+      ctx.fillStyle = '#0f5132';
+      ctx.font = `bold 32px ${fontF}`;
+      ctx.fillText(`${s.g.label}  |  ৩০ জুন ২৬ বেসিক = ${formatTk(s.juneBasic)} টাকা`, W / 2, 298);
+
+      // Subtle Center Watermark
+      ctx.save();
+      ctx.globalAlpha = 0.06;
+      ctx.fillStyle = '#0f5132';
+      ctx.beginPath(); ctx.arc(W / 2, 940, 230, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 0.10;
+      ctx.fillStyle = '#0f5132';
+      ctx.font = `bold 34px ${fontF}`;
+      ctx.fillText('জাতীয় বেতনস্কেল ২০২৬', W / 2, 928);
+      ctx.font = `bold 26px ${fontF}`;
+      ctx.fillText('প্রস্তুতকারক: শাহ আলম', W / 2, 974);
+      ctx.restore();
+
+      // Arrear Summary Box
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, 72, 392, W - 144, 178, 24);
+      ctx.fill();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = '#198754'; ctx.stroke();
+
+      ctx.fillStyle = '#0f5132';
+      ctx.font = `bold 30px ${fontF}`;
+      ctx.fillText(`বকেয়া হিসাব (${toBnDigits(s.months)} মাস)`, W / 2, 438);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#1e293b';
+      ctx.font = `bold 27px ${fontF}`;
+      ctx.fillText(`গ্রস মূল বকেয়া: ${formatTk(s.grossBasicArrear)} টাকা   |   কর্তন ও সমন্বয়: ${formatTk(s.totalDeductions)} টাকা`, 104, 488);
+
+      ctx.fillStyle = '#0f5132';
+      ctx.font = `bold 33px ${fontF}`;
+      ctx.fillText(`নিট বকেয়া হাতে পাবেন = ${formatTk(s.netArrear)} টাকা`, 104, 540);
+
+      // 4 Phase Cards
+      const phases = [
+        {
+          title: `১ম ধাপ: ১ জুলাই – ৩১ ডিসেম্বর ২০২৬ (${s.p1LabelPct})`,
+          color: '#1d4ed8', bg: '#eff6ff',
+          line1: `i) বেসিক = ${formatTk(s.p1Basic)} টাকা   (বাড়িভাড়া ${formatTk(s.p1HR)} + চিকিৎসা ৫০০)`,
+          line2: `ii) ১০% কর্তন = ${formatTk(s.p1Ded)} টাকা   |   নিট প্রাপ্য = ${formatTk(s.p1Net)} টাকা`
+        },
+        {
+          title: `২য় ধাপ: ১ জানুয়ারি – ৩০ জুন ২০২৭ (${s.p2LabelPct})`,
+          color: '#15803d', bg: '#f0fdf4',
+          line1: `i) বেসিক = ${formatTk(s.p2Basic)} টাকা   (বাড়িভাড়া ${formatTk(s.p2HR)} + চিকিৎসা ৫০০)`,
+          line2: `ii) ১০% কর্তন = ${formatTk(s.p2Ded)} টাকা   |   নিট প্রাপ্য = ${formatTk(s.p2Net)} টাকা`
+        },
+        {
+          title: `৩য় ধাপ: ১ জুলাই – ৩১ ডিসেম্বর ২০২৭ (১০০% + ইনক্রিমেন্ট)`,
+          color: '#d97706', bg: '#fffbeb',
+          line1: `i) বেসিক = ${formatTk(s.p3Basic)} টাকা   (বাড়িভাড়া ${formatTk(s.p3aHR)} + চিকিৎসা ৫০০)`,
+          line2: `ii) ১০% কর্তন = ${formatTk(s.p3aDed)} টাকা   |   নিট প্রাপ্য = ${formatTk(s.p3aNet)} টাকা`
+        },
+        {
+          title: `৪র্থ ধাপ: ১ জানুয়ারি ২০২৮ থেকে (১৫% বাড়িভাড়া + ৫০% উৎসব)`,
+          color: '#7e22ce', bg: '#faf5ff',
+          line1: `i) বেসিক = ${formatTk(s.p3Basic)} টাকা   (১৫% বাড়িভাড়া ${formatTk(s.p3bHR)} + চিকিৎসা ৫০০)`,
+          line2: `ii) নিট প্রাপ্য = ${formatTk(s.p3bNet)} টাকা   |   উৎসব ভাতা (৫০%) = ${formatTk(s.fest2028)} টাকা`
+        }
+      ];
+
+      let y = 594;
+      const cardH = 188, gap = 20;
+      phases.forEach(p => {
+        ctx.fillStyle = p.bg;
+        roundRect(ctx, 72, y, W - 144, cardH, 22);
+        ctx.fill();
+        ctx.lineWidth = 1.5; ctx.strokeStyle = '#cbd5e1'; ctx.stroke();
+
+        // Colored Left Accent Bar
+        ctx.fillStyle = p.color;
+        roundRect(ctx, 72, y, 16, cardH, 8);
+        ctx.fill();
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#0f172a';
+        ctx.font = `bold 29px ${fontF}`;
+        ctx.fillText(p.title, W / 2 + 6, y + 46);
+
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#1e293b';
+        ctx.font = `bold 25px ${fontF}`;
+        ctx.fillText(p.line1, 112, y + 102);
+
+        ctx.fillStyle = p.color;
+        ctx.font = `bold 27px ${fontF}`;
+        ctx.fillText(p.line2, 112, y + 152);
+
+        y += cardH + gap;
+      });
+
+      // Optional Teacher Name & Footer Credit
+      ctx.textAlign = 'center';
+      if (s.teacherName || s.instituteName) {
+        ctx.fillStyle = '#0f172a';
+        ctx.font = `bold 28px ${fontF}`;
+        const tLine = [s.teacherName, s.instituteName].filter(Boolean).join(' — ');
+        ctx.fillText(tLine, W / 2, 1446);
+      }
+
+      // Fixed Creator Footer inside Poster
+      ctx.fillStyle = '#0f5132';
+      roundRect(ctx, 72, 1470, W - 144, 70, 16);
+      ctx.fill();
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `bold 24px ${fontF}`;
+      ctx.fillText('প্রস্তুতকারক: শাহ আলম, প্রভাষক (হাদিস), নয়াটোলা এ ইউ এন মডেল কামিল মাদ্রাসা', W / 2, 1514);
+
+      lastPosterUrl = canvas.toDataURL('image/png');
+      document.getElementById('posterPreviewImg').src = lastPosterUrl;
+      document.getElementById('posterModal').classList.add('open');
+    }
+
+    function closePosterModal() {
+      document.getElementById('posterModal').classList.remove('open');
+    }
+
+    function downloadPoster() {
+      if (!lastPosterUrl) return;
+      const a = document.createElement('a');
+      a.href = lastPosterUrl;
+      a.download = `MPO_PayScale_2026_Grade_${lastState.g.grade}.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    async function sharePoster() {
+      if (!lastPosterUrl) return;
+      try {
+        const res = await fetch(lastPosterUrl);
+        const blob = await res.blob();
+        const file = new File([blob], `MPO_PayScale_2026_Grade_${lastState.g.grade}.png`, { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({
+            files: [file],
+            title: 'এমপিও পে-স্কেল ২০২৬ ও বকেয়া হিসাব',
+            text: 'জাতীয় বেতনস্কেল ২০২৬ অনুযায়ী আমার বেতন ও বকেয়া হিসাব।'
+          });
+        } else {
+          alert('সরাসরি শেয়ার এই ব্রাউজারে সাপোর্ট করছে না। অনুগ্রহ করে "গ্যালারিতে সেভ" বাটনে চাপ দিয়ে ছবিটি ডাউনলোড করে WhatsApp-এ পাঠান।');
+        }
+      } catch (e) {
+        if (e.name !== 'AbortError') {
+          alert('প্রথমে "গ্যালারিতে সেভ" বাটনে চাপ দিয়ে ছবি ডাউনলোড করে WhatsApp-এ পাঠান।');
+        }
+      }
+    }
+
+    // ==================== CHART TAB ====================
     function renderChartSteps() {
       const gradeNum = Number(document.getElementById('chartGradeSelect').value);
       const g = getGradeObj(gradeNum);
-
       let rows = "";
       const maxLen = Math.max(g.s15.length, g.s26.length);
       for (let i = 0; i < maxLen; i++) {
         const v15 = g.s15[i] !== undefined ? formatTk(g.s15[i]) : "—";
         const v26 = g.s26[i] !== undefined ? formatTk(g.s26[i]) : "—";
-        rows += `
-          <tr>
-            <td><strong>ধাপ ${toBnDigits(i + 1)}</strong></td>
-            <td class="num">${v15}</td>
-            <td class="num" style="color:#0f5132;">${v26}</td>
-          </tr>
-        `;
+        rows += `<tr><td><strong>ধাপ ${toBnDigits(i + 1)}</strong></td><td class="num">${v15}</td><td class="num" style="color:#0f5132;">${v26}</td></tr>`;
       }
-
       document.getElementById('chartStepComparison').innerHTML = `
-        <div class="info-banner" style="margin-top:8px;">
-          <strong>${g.label}</strong> — ${g.roles}
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>ধাপ</th>
-                <th class="num">২০১৫ স্কেল (৳)</th>
-                <th class="num">২০২৬ স্কেল (৳)</th>
-              </tr>
-            </thead>
-            <tbody>${rows}</tbody>
-          </table>
-        </div>
-      `;
+        <div class="info-banner" style="margin-top:8px;"><strong>${g.label}</strong> — ${g.roles}</div>
+        <div class="table-wrap"><table><thead><tr><th>ধাপ</th><th class="num">২০১৫ স্কেল (৳)</th><th class="num">২০২৬ স্কেল (৳)</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     }
 
     function renderAllGradesSummary() {
       let html = "";
       PAY_SCALES.forEach(g => {
-        const s15Range = g.s15.length === 1
-          ? `${formatTk(g.s15[0])}`
-          : `${formatTk(g.s15[0])}–${formatTk(g.s15[g.s15.length - 1])}`;
-        const s26Range = g.s26.length === 1
-          ? `${formatTk(g.s26[0])}`
-          : `${formatTk(g.s26[0])}–${formatTk(g.s26[g.s26.length - 1])}`;
-        const rates = g.grade <= 9 ? "৪০%/৭০%" : "৫০%/৭৫%";
-        html += `
-          <tr>
-            <td><strong>${g.label}</strong></td>
-            <td class="hide-mobile">${g.roles}</td>
-            <td>${s15Range}</td>
-            <td><strong>${s26Range}</strong></td>
-            <td class="num">${rates}</td>
-          </tr>
-        `;
+        const s15Range = g.s15.length === 1 ? `${formatTk(g.s15[0])}` : `${formatTk(g.s15[0])}–${formatTk(g.s15[g.s15.length - 1])}`;
+        const s26Range = g.s26.length === 1 ? `${formatTk(g.s26[0])}` : `${formatTk(g.s26[0])}–${formatTk(g.s26[g.s26.length - 1])}`;
+        html += `<tr><td><strong>${g.label}</strong></td><td class="hide-mobile">${g.roles}</td><td>${s15Range}</td><td><strong>${s26Range}</strong></td><td class="num">${g.grade <= 9 ? "৪০%/৭০%" : "৫০%/৭৫%"}</td></tr>`;
       });
       document.getElementById('allGradesSummaryBody').innerHTML = html;
     }
 
     function jumpToGradeCalculator() {
-      const gVal = document.getElementById('chartGradeSelect').value;
-      document.getElementById('gradeSelect').value = gVal;
+      document.getElementById('gradeSelect').value = document.getElementById('chartGradeSelect').value;
       onGradeChange();
-      const firstBtn = document.querySelectorAll('.tab-btn')[0];
-      switchTab('dashboard', firstBtn);
+      switchTab('dashboard', document.querySelectorAll('.tab-btn')[0]);
     }
 
     init();
